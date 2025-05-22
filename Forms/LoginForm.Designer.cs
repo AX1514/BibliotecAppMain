@@ -36,11 +36,12 @@
             pictureBox3 = new PictureBox();
             panel1 = new Panel();
             panel2 = new Panel();
-            button1 = new Button();
+            iniciarSesionBtn = new Button();
             label4 = new Label();
             button2 = new Button();
-            textBox1 = new TextBox();
+            usuarioTxt = new TextBox();
             contraTxt = new TextBox();
+            mostrarContraCheckBox = new CheckBox();
             ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
             ((System.ComponentModel.ISupportInitialize)pictureBox2).BeginInit();
             ((System.ComponentModel.ISupportInitialize)pictureBox3).BeginInit();
@@ -77,7 +78,6 @@
             label2.Size = new Size(66, 18);
             label2.TabIndex = 2;
             label2.Text = "Usuario";
-            label2.Click += label2_Click;
             // 
             // label3
             // 
@@ -126,18 +126,19 @@
             panel2.Size = new Size(236, 1);
             panel2.TabIndex = 8;
             // 
-            // button1
+            // iniciarSesionBtn
             // 
-            button1.BackColor = Color.DarkRed;
-            button1.FlatStyle = FlatStyle.Flat;
-            button1.Font = new Font("Arial Rounded MT Bold", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            button1.ForeColor = Color.White;
-            button1.Location = new Point(26, 350);
-            button1.Name = "button1";
-            button1.Size = new Size(241, 30);
-            button1.TabIndex = 9;
-            button1.Text = "Iniciar Sesión";
-            button1.UseVisualStyleBackColor = false;
+            iniciarSesionBtn.BackColor = Color.DarkRed;
+            iniciarSesionBtn.FlatStyle = FlatStyle.Flat;
+            iniciarSesionBtn.Font = new Font("Arial Rounded MT Bold", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            iniciarSesionBtn.ForeColor = Color.White;
+            iniciarSesionBtn.Location = new Point(26, 350);
+            iniciarSesionBtn.Name = "iniciarSesionBtn";
+            iniciarSesionBtn.Size = new Size(241, 30);
+            iniciarSesionBtn.TabIndex = 9;
+            iniciarSesionBtn.Text = "Iniciar Sesión";
+            iniciarSesionBtn.UseVisualStyleBackColor = false;
+            iniciarSesionBtn.Click += iniciarSesionBtn_Click;
             // 
             // label4
             // 
@@ -145,7 +146,7 @@
             label4.BorderStyle = BorderStyle.FixedSingle;
             label4.Font = new Font("Arial Rounded MT Bold", 9F, FontStyle.Regular, GraphicsUnit.Point, 0);
             label4.ForeColor = Color.DarkCyan;
-            label4.Location = new Point(166, 333);
+            label4.Location = new Point(26, 331);
             label4.Name = "label4";
             label4.Size = new Size(103, 16);
             label4.TabIndex = 10;
@@ -164,15 +165,15 @@
             button2.Text = "Registrarse";
             button2.UseVisualStyleBackColor = false;
             // 
-            // textBox1
+            // usuarioTxt
             // 
-            textBox1.BorderStyle = BorderStyle.FixedSingle;
-            textBox1.Font = new Font("Montserrat Medium", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            textBox1.Location = new Point(67, 216);
-            textBox1.Name = "textBox1";
-            textBox1.PlaceholderText = "Ingresar usuario";
-            textBox1.Size = new Size(202, 27);
-            textBox1.TabIndex = 13;
+            usuarioTxt.BorderStyle = BorderStyle.FixedSingle;
+            usuarioTxt.Font = new Font("Montserrat Medium", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            usuarioTxt.Location = new Point(67, 216);
+            usuarioTxt.Name = "usuarioTxt";
+            usuarioTxt.PlaceholderText = "Ingresar usuario";
+            usuarioTxt.Size = new Size(202, 27);
+            usuarioTxt.TabIndex = 13;
             // 
             // contraTxt
             // 
@@ -186,17 +187,31 @@
             contraTxt.TabIndex = 14;
             contraTxt.Tag = "";
             // 
+            // mostrarContraCheckBox
+            // 
+            mostrarContraCheckBox.AutoSize = true;
+            mostrarContraCheckBox.BackColor = Color.Transparent;
+            mostrarContraCheckBox.FlatStyle = FlatStyle.Popup;
+            mostrarContraCheckBox.Font = new Font("Arial Rounded MT Bold", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            mostrarContraCheckBox.Location = new Point(194, 322);
+            mostrarContraCheckBox.Name = "mostrarContraCheckBox";
+            mostrarContraCheckBox.Size = new Size(75, 19);
+            mostrarContraCheckBox.TabIndex = 15;
+            mostrarContraCheckBox.Text = "Mostrar";
+            mostrarContraCheckBox.UseVisualStyleBackColor = false;
+            // 
             // LoginForm
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.White;
             ClientSize = new Size(292, 447);
+            Controls.Add(mostrarContraCheckBox);
             Controls.Add(contraTxt);
-            Controls.Add(textBox1);
+            Controls.Add(usuarioTxt);
             Controls.Add(button2);
             Controls.Add(label4);
-            Controls.Add(button1);
+            Controls.Add(iniciarSesionBtn);
             Controls.Add(panel2);
             Controls.Add(panel1);
             Controls.Add(pictureBox3);
@@ -209,7 +224,6 @@
             Name = "LoginForm";
             StartPosition = FormStartPosition.CenterScreen;
             Text = "Iniciar Sesión";
-            Load += Form1_Load;
             ((System.ComponentModel.ISupportInitialize)pictureBox1).EndInit();
             ((System.ComponentModel.ISupportInitialize)pictureBox2).EndInit();
             ((System.ComponentModel.ISupportInitialize)pictureBox3).EndInit();
@@ -227,10 +241,11 @@
         private PictureBox pictureBox3;
         private Panel panel1;
         private Panel panel2;
-        private Button button1;
+        private Button iniciarSesionBtn;
         private Label label4;
         private Button button2;
-        private TextBox textBox1;
+        private TextBox usuarioTxt;
         private TextBox contraTxt;
+        private CheckBox mostrarContraCheckBox;
     }
 }
