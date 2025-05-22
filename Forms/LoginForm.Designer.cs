@@ -37,11 +37,12 @@
             panel1 = new Panel();
             panel2 = new Panel();
             iniciarSesionBtn = new Button();
-            label4 = new Label();
-            button2 = new Button();
+            limpiarCamposLbl = new Label();
+            registrarseBtn = new Button();
             usuarioTxt = new TextBox();
             contraTxt = new TextBox();
             mostrarContraCheckBox = new CheckBox();
+            cerrarBtn = new Button();
             ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
             ((System.ComponentModel.ISupportInitialize)pictureBox2).BeginInit();
             ((System.ComponentModel.ISupportInitialize)pictureBox3).BeginInit();
@@ -50,7 +51,7 @@
             // pictureBox1
             // 
             pictureBox1.Image = Properties.Resources.ayuntamientologo;
-            pictureBox1.Location = new Point(41, 27);
+            pictureBox1.Location = new Point(41, 42);
             pictureBox1.Name = "pictureBox1";
             pictureBox1.Size = new Size(217, 101);
             pictureBox1.SizeMode = PictureBoxSizeMode.Zoom;
@@ -140,30 +141,32 @@
             iniciarSesionBtn.UseVisualStyleBackColor = false;
             iniciarSesionBtn.Click += iniciarSesionBtn_Click;
             // 
-            // label4
+            // limpiarCamposLbl
             // 
-            label4.AutoSize = true;
-            label4.BorderStyle = BorderStyle.FixedSingle;
-            label4.Font = new Font("Arial Rounded MT Bold", 9F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            label4.ForeColor = Color.DarkCyan;
-            label4.Location = new Point(26, 331);
-            label4.Name = "label4";
-            label4.Size = new Size(103, 16);
-            label4.TabIndex = 10;
-            label4.Text = "Limpiar campos";
+            limpiarCamposLbl.AutoSize = true;
+            limpiarCamposLbl.BorderStyle = BorderStyle.FixedSingle;
+            limpiarCamposLbl.Font = new Font("Arial Rounded MT Bold", 9F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            limpiarCamposLbl.ForeColor = Color.DarkCyan;
+            limpiarCamposLbl.Location = new Point(26, 331);
+            limpiarCamposLbl.Name = "limpiarCamposLbl";
+            limpiarCamposLbl.Size = new Size(103, 16);
+            limpiarCamposLbl.TabIndex = 10;
+            limpiarCamposLbl.Text = "Limpiar campos";
+            limpiarCamposLbl.Click += limpiarCamposLbl_Click;
             // 
-            // button2
+            // registrarseBtn
             // 
-            button2.BackColor = Color.DarkRed;
-            button2.FlatStyle = FlatStyle.Flat;
-            button2.Font = new Font("Arial Rounded MT Bold", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            button2.ForeColor = Color.White;
-            button2.Location = new Point(81, 386);
-            button2.Name = "button2";
-            button2.Size = new Size(136, 28);
-            button2.TabIndex = 12;
-            button2.Text = "Registrarse";
-            button2.UseVisualStyleBackColor = false;
+            registrarseBtn.BackColor = Color.DarkRed;
+            registrarseBtn.FlatStyle = FlatStyle.Flat;
+            registrarseBtn.Font = new Font("Arial Rounded MT Bold", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            registrarseBtn.ForeColor = Color.White;
+            registrarseBtn.Location = new Point(81, 386);
+            registrarseBtn.Name = "registrarseBtn";
+            registrarseBtn.Size = new Size(136, 28);
+            registrarseBtn.TabIndex = 12;
+            registrarseBtn.Text = "Registrarse";
+            registrarseBtn.UseVisualStyleBackColor = false;
+            registrarseBtn.Click += registrarseBtn_Click;
             // 
             // usuarioTxt
             // 
@@ -174,6 +177,8 @@
             usuarioTxt.PlaceholderText = "Ingresar usuario";
             usuarioTxt.Size = new Size(202, 27);
             usuarioTxt.TabIndex = 13;
+            usuarioTxt.TextAlign = HorizontalAlignment.Center;
+            usuarioTxt.Enter += usuarioTxt_Enter;
             // 
             // contraTxt
             // 
@@ -181,11 +186,13 @@
             contraTxt.Font = new Font("Montserrat Medium", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
             contraTxt.Location = new Point(67, 286);
             contraTxt.Name = "contraTxt";
-            contraTxt.PasswordChar = '*';
             contraTxt.PlaceholderText = "Ingresar contraseña";
             contraTxt.Size = new Size(200, 27);
             contraTxt.TabIndex = 14;
             contraTxt.Tag = "";
+            contraTxt.TextAlign = HorizontalAlignment.Center;
+            contraTxt.UseSystemPasswordChar = true;
+            contraTxt.Enter += contraTxt_Enter;
             // 
             // mostrarContraCheckBox
             // 
@@ -193,12 +200,27 @@
             mostrarContraCheckBox.BackColor = Color.Transparent;
             mostrarContraCheckBox.FlatStyle = FlatStyle.Popup;
             mostrarContraCheckBox.Font = new Font("Arial Rounded MT Bold", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            mostrarContraCheckBox.Location = new Point(194, 322);
+            mostrarContraCheckBox.Location = new Point(183, 322);
             mostrarContraCheckBox.Name = "mostrarContraCheckBox";
             mostrarContraCheckBox.Size = new Size(75, 19);
             mostrarContraCheckBox.TabIndex = 15;
             mostrarContraCheckBox.Text = "Mostrar";
             mostrarContraCheckBox.UseVisualStyleBackColor = false;
+            mostrarContraCheckBox.CheckedChanged += mostrarContraCheckBox_CheckedChanged;
+            // 
+            // cerrarBtn
+            // 
+            cerrarBtn.BackColor = Color.DarkRed;
+            cerrarBtn.FlatStyle = FlatStyle.Flat;
+            cerrarBtn.Font = new Font("Arial Rounded MT Bold", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            cerrarBtn.ForeColor = Color.White;
+            cerrarBtn.Location = new Point(212, 8);
+            cerrarBtn.Name = "cerrarBtn";
+            cerrarBtn.Size = new Size(68, 28);
+            cerrarBtn.TabIndex = 16;
+            cerrarBtn.Text = "Cerrar";
+            cerrarBtn.UseVisualStyleBackColor = false;
+            cerrarBtn.Click += cerrarBtn_Click;
             // 
             // LoginForm
             // 
@@ -206,11 +228,12 @@
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.White;
             ClientSize = new Size(292, 447);
+            Controls.Add(cerrarBtn);
             Controls.Add(mostrarContraCheckBox);
             Controls.Add(contraTxt);
             Controls.Add(usuarioTxt);
-            Controls.Add(button2);
-            Controls.Add(label4);
+            Controls.Add(registrarseBtn);
+            Controls.Add(limpiarCamposLbl);
             Controls.Add(iniciarSesionBtn);
             Controls.Add(panel2);
             Controls.Add(panel1);
@@ -242,10 +265,11 @@
         private Panel panel1;
         private Panel panel2;
         private Button iniciarSesionBtn;
-        private Label label4;
-        private Button button2;
+        private Label limpiarCamposLbl;
+        private Button registrarseBtn;
         private TextBox usuarioTxt;
-        private TextBox contraTxt;
         private CheckBox mostrarContraCheckBox;
+        private Button cerrarBtn;
+        private TextBox contraTxt;
     }
 }
