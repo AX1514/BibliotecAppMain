@@ -1,6 +1,6 @@
 ﻿namespace BibliotecaApp
 {
-    partial class Form1
+    partial class LoginForm
     {
         /// <summary>
         ///  Required designer variable.
@@ -39,6 +39,8 @@
             button1 = new Button();
             label4 = new Label();
             button2 = new Button();
+            textBox1 = new TextBox();
+            contraTxt = new TextBox();
             ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
             ((System.ComponentModel.ISupportInitialize)pictureBox2).BeginInit();
             ((System.ComponentModel.ISupportInitialize)pictureBox3).BeginInit();
@@ -59,7 +61,7 @@
             label1.AutoSize = true;
             label1.Font = new Font("Arial Rounded MT Bold", 14.25F, FontStyle.Regular, GraphicsUnit.Point, 0);
             label1.ForeColor = Color.DarkRed;
-            label1.Location = new Point(81, 146);
+            label1.Location = new Point(84, 146);
             label1.Name = "label1";
             label1.Size = new Size(133, 22);
             label1.TabIndex = 1;
@@ -129,7 +131,7 @@
             button1.BackColor = Color.DarkRed;
             button1.FlatStyle = FlatStyle.Flat;
             button1.Font = new Font("Arial Rounded MT Bold", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            button1.ForeColor = Color.Aquamarine;
+            button1.ForeColor = Color.White;
             button1.Location = new Point(26, 350);
             button1.Name = "button1";
             button1.Size = new Size(241, 30);
@@ -140,11 +142,12 @@
             // label4
             // 
             label4.AutoSize = true;
+            label4.BorderStyle = BorderStyle.FixedSingle;
             label4.Font = new Font("Arial Rounded MT Bold", 9F, FontStyle.Regular, GraphicsUnit.Point, 0);
             label4.ForeColor = Color.DarkCyan;
             label4.Location = new Point(166, 333);
             label4.Name = "label4";
-            label4.Size = new Size(101, 14);
+            label4.Size = new Size(103, 16);
             label4.TabIndex = 10;
             label4.Text = "Limpiar campos";
             // 
@@ -153,7 +156,7 @@
             button2.BackColor = Color.DarkRed;
             button2.FlatStyle = FlatStyle.Flat;
             button2.Font = new Font("Arial Rounded MT Bold", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            button2.ForeColor = Color.Aquamarine;
+            button2.ForeColor = Color.White;
             button2.Location = new Point(81, 386);
             button2.Name = "button2";
             button2.Size = new Size(136, 28);
@@ -161,12 +164,36 @@
             button2.Text = "Registrarse";
             button2.UseVisualStyleBackColor = false;
             // 
-            // Form1
+            // textBox1
+            // 
+            textBox1.BorderStyle = BorderStyle.FixedSingle;
+            textBox1.Font = new Font("Montserrat Medium", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            textBox1.Location = new Point(67, 216);
+            textBox1.Name = "textBox1";
+            textBox1.PlaceholderText = "Ingresar usuario";
+            textBox1.Size = new Size(200, 27);
+            textBox1.TabIndex = 13;
+            // 
+            // contraTxt
+            // 
+            contraTxt.BorderStyle = BorderStyle.FixedSingle;
+            contraTxt.Font = new Font("Montserrat Medium", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            contraTxt.Location = new Point(67, 286);
+            contraTxt.Name = "contraTxt";
+            contraTxt.PasswordChar = '*';
+            contraTxt.PlaceholderText = "Ingresar contraseña";
+            contraTxt.Size = new Size(200, 27);
+            contraTxt.TabIndex = 14;
+            contraTxt.Tag = "";
+            // 
+            // LoginForm
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.White;
             ClientSize = new Size(292, 447);
+            Controls.Add(contraTxt);
+            Controls.Add(textBox1);
             Controls.Add(button2);
             Controls.Add(label4);
             Controls.Add(button1);
@@ -179,9 +206,9 @@
             Controls.Add(label1);
             Controls.Add(pictureBox1);
             FormBorderStyle = FormBorderStyle.None;
-            Name = "Form1";
+            Name = "LoginForm";
             StartPosition = FormStartPosition.CenterScreen;
-            Text = "Form1";
+            Text = "Iniciar Sesión";
             Load += Form1_Load;
             ((System.ComponentModel.ISupportInitialize)pictureBox1).EndInit();
             ((System.ComponentModel.ISupportInitialize)pictureBox2).EndInit();
@@ -203,5 +230,7 @@
         private Button button1;
         private Label label4;
         private Button button2;
+        private TextBox textBox1;
+        private TextBox contraTxt;
     }
 }
