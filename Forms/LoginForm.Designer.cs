@@ -171,7 +171,7 @@
             textBox1.Location = new Point(67, 216);
             textBox1.Name = "textBox1";
             textBox1.PlaceholderText = "Ingresar usuario";
-            textBox1.Size = new Size(200, 27);
+            textBox1.Size = new Size(202, 27);
             textBox1.TabIndex = 13;
             // 
             // contraTxt
