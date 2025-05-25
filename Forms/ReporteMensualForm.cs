@@ -10,11 +10,18 @@ using System.Windows.Forms;
 
 namespace BibliotecaApp.Forms
 {
-    public partial class EntradaDatosForm : Form
+    public partial class ReporteMensualForm : Form
     {
-        public EntradaDatosForm()
+        public ReporteMensualForm()
         {
             InitializeComponent();
+        }
+
+        private void volverBtn_Click(object sender, EventArgs e)
+        {
+            ElegirAccionForm elegirAccionForm = new ElegirAccionForm();
+            this.Hide();
+            elegirAccionForm.Show();
         }
     }
 }

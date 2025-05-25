@@ -52,11 +52,15 @@ namespace BibliotecaApp
             {
                 this.Hide();
                 MessageBox.Show("Bienvenido " + nombre);
+                ElegirAccionForm elegirAccionForm = new ElegirAccionForm();
+                elegirAccionForm.Show();
             }
             else
             {
                 MessageBox.Show("No existe el usuario: " + nombre);
             }
+
+
         }
 
         private void registrarseBtn_Click(object sender, EventArgs e)

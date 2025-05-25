@@ -1,6 +1,6 @@
 ﻿namespace BibliotecaApp.Forms
 {
-    partial class EntradaDatosForm
+    partial class RegistroAtendidosForm
     {
         /// <summary>
         /// Required designer variable.
@@ -28,32 +28,38 @@
         /// </summary>
         private void InitializeComponent()
         {
-            textBox1 = new TextBox();
+            volverBtn = new Button();
             SuspendLayout();
             // 
-            // textBox1
+            // volverBtn
             // 
-            textBox1.Location = new Point(330, 172);
-            textBox1.Name = "textBox1";
-            textBox1.Size = new Size(100, 23);
-            textBox1.TabIndex = 0;
+            volverBtn.BackColor = Color.DarkRed;
+            volverBtn.FlatStyle = FlatStyle.Flat;
+            volverBtn.Font = new Font("Arial Rounded MT Bold", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            volverBtn.ForeColor = Color.White;
+            volverBtn.Location = new Point(720, 12);
+            volverBtn.Name = "volverBtn";
+            volverBtn.Size = new Size(68, 28);
+            volverBtn.TabIndex = 22;
+            volverBtn.Text = "Volver";
+            volverBtn.UseVisualStyleBackColor = false;
+            volverBtn.Click += volverBtn_Click;
             // 
-            // EntradaDatosForm
+            // RegistroAtendidosForm
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(800, 450);
-            Controls.Add(textBox1);
+            Controls.Add(volverBtn);
             FormBorderStyle = FormBorderStyle.None;
-            Name = "EntradaDatosForm";
+            Name = "RegistroAtendidosForm";
             StartPosition = FormStartPosition.CenterScreen;
-            Text = "EntradaDatosForm";
+            Text = "RegistroAtendidosForm";
             ResumeLayout(false);
-            PerformLayout();
         }
 
         #endregion
 
-        private TextBox textBox1;
+        private Button volverBtn;
     }
 }
