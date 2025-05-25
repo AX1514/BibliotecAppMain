@@ -19,7 +19,7 @@ namespace BibliotecaApp.Forms.Acciones
 
         private void volverBtn_Click(object sender, EventArgs e)
         {
-            ElegirAccionForm elegirForm = new ElegirAccionForm();
+            ElegirAccionForm elegirForm = new ElegirAccionForm("NombreUsuario");
             this.Hide();
             elegirForm.Show();
         }

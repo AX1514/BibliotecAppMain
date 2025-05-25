@@ -14,6 +14,56 @@ namespace BibliotecaApp
             string nombre = usuarioTxt.Text.Trim();
             string contraseña = contraTxt.Text.Trim();
 
+            if (string.IsNullOrEmpty(nombre))
+            {
+                MessageBox.Show("Ingrese un usuario válido.");
+                return;
+            }
+
+            if (string.IsNullOrEmpty(contraseña))
+            {
+                MessageBox.Show("Ingrese una contraseña válida.");
+                return;
+            }
+
+            MySqlConnection con = new MySqlConnection("server=127.0.0.1;Database=biblioteca;User Id=root;password=12345");
+            try
+            {
+                con.Open();
+                string sql = "SELECT usuario, contrasena FROM usuarios WHERE usuario = @usuario AND contrasena = @contrasena";
+                MySqlCommand cmd = new MySqlCommand(sql, con);
+                cmd.Parameters.AddWithValue("@usuario", nombre);
+                cmd.Parameters.AddWithValue("@contrasena", contraseña);
+
+                MySqlDataReader read = cmd.ExecuteReader();
+                if (read.Read())
+                {
+                    this.Hide();
+                    MessageBox.Show("Bienvenido, " + nombre);
+                    ElegirAccionForm elegirAccionForm = new ElegirAccionForm(nombre); // Pasa el nombre
+                    elegirAccionForm.Show();
+                }
+                else
+                {
+                    MessageBox.Show("Usuario o contraseña incorrectos.");
+                }
+            }
+            catch (MySqlException ex)
+            {
+                MessageBox.Show("Error: " + ex.Message);
+            }
+            finally
+            {
+                con.Close();
+            }
+        }
+
+        /*
+        private void iniciarSesionBtn_Click(object sender, EventArgs e)
+        {
+            string nombre = usuarioTxt.Text.Trim();
+            string contraseña = contraTxt.Text.Trim();
+
             if (string.IsNullOrEmpty(nombre) || nombre == "Ingrese un usuario, por favor.")
             {
                 MessageBox.Show("Por favor, ingrese un usuario válido.");
@@ -56,7 +106,7 @@ namespace BibliotecaApp
 
 
         }
-
+        */
         private void registrarseBtn_Click(object sender, EventArgs e)
         {
             RegistroForm registroForm = new RegistroForm();
@@ -75,14 +125,6 @@ namespace BibliotecaApp
 
         private void contraTxt_Enter(object sender, EventArgs e)
         {
-
-            /*
-            if (string.IsNullOrWhiteSpace(contraTxt.Text) || contraTxt.Text == "Ingrese una contraseña, por favor.")
-            {
-                MessageBox.Show("Por favor ingresa una contraseña válida.");
-                return;
-            }
-            */
 
             if (contraTxt.Text == "Ingrese una contraseña, por favor.")
             {

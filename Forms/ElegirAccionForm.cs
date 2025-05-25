@@ -13,17 +13,23 @@ namespace BibliotecaApp.Forms
 {
     public partial class ElegirAccionForm : Form
     {
+
+        public ElegirAccionForm(string nombreUsuario) // Constructor modificado
+        {
+            InitializeComponent();
+            usuarioLbl.Text = $"Bienvenido, {nombreUsuario}"; // Muestra el nombre en el label
+        }
+
+        /*
         public ElegirAccionForm()
         {
             InitializeComponent();
             usuarioLbl.Text = $"Bienvenido, usuario";
-        }
+        } */
 
         private void cerrarSesionBtn_Click(object sender, EventArgs e)
         {
-            // string nombre = usuarioTxt.Text;
-
-            MessageBox.Show("¡Adios!");
+            MessageBox.Show("¡Hasta pronto!"); // Mensaje sin el label
             LoginForm loginForm = new LoginForm();
             this.Hide();
             loginForm.Show();
