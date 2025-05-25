@@ -267,9 +267,9 @@
         private Button iniciarSesionBtn;
         private Label limpiarCamposLbl;
         private Button registrarseBtn;
-        private TextBox usuarioTxt;
         private CheckBox mostrarContraCheckBox;
         private Button cerrarBtn;
         private TextBox contraTxt;
+        public TextBox usuarioTxt;
     }
 }

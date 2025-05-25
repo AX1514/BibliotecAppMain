@@ -34,13 +34,16 @@
             label1 = new Label();
             pictureBox1 = new PictureBox();
             registroMaterialesBtn = new Button();
-            button1 = new Button();
-            button4 = new Button();
-            button2 = new Button();
-            button3 = new Button();
-            button5 = new Button();
-            button6 = new Button();
+            visitasBtn = new Button();
+            prestamosBtn = new Button();
+            lecturaBtn = new Button();
+            serviciosDigitalesBtn = new Button();
+            actividadesBtn = new Button();
+            observacionesBtn = new Button();
+            pictureBox2 = new PictureBox();
+            usuarioLbl = new Label();
             ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)pictureBox2).BeginInit();
             SuspendLayout();
             // 
             // cerrarSesionBtn
@@ -120,95 +123,124 @@
             registroMaterialesBtn.UseVisualStyleBackColor = false;
             registroMaterialesBtn.Click += registroMaterialesBtn_Click;
             // 
-            // button1
+            // visitasBtn
             // 
-            button1.BackColor = Color.DarkRed;
-            button1.FlatStyle = FlatStyle.Flat;
-            button1.Font = new Font("Arial Rounded MT Bold", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            button1.ForeColor = Color.White;
-            button1.Location = new Point(519, 80);
-            button1.Name = "button1";
-            button1.Size = new Size(241, 30);
-            button1.TabIndex = 25;
-            button1.Text = "Visitas guiadas";
-            button1.UseVisualStyleBackColor = false;
+            visitasBtn.BackColor = Color.DarkRed;
+            visitasBtn.FlatStyle = FlatStyle.Flat;
+            visitasBtn.Font = new Font("Arial Rounded MT Bold", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            visitasBtn.ForeColor = Color.White;
+            visitasBtn.Location = new Point(519, 80);
+            visitasBtn.Name = "visitasBtn";
+            visitasBtn.Size = new Size(241, 30);
+            visitasBtn.TabIndex = 25;
+            visitasBtn.Text = "Visitas guiadas";
+            visitasBtn.UseVisualStyleBackColor = false;
+            visitasBtn.Click += visitasBtn_Click;
             // 
-            // button4
+            // prestamosBtn
             // 
-            button4.BackColor = Color.DarkRed;
-            button4.FlatStyle = FlatStyle.Flat;
-            button4.Font = new Font("Arial Rounded MT Bold", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            button4.ForeColor = Color.White;
-            button4.Location = new Point(272, 152);
-            button4.Name = "button4";
-            button4.Size = new Size(241, 28);
-            button4.TabIndex = 26;
-            button4.Text = "Préstamos a domicilio";
-            button4.UseVisualStyleBackColor = false;
+            prestamosBtn.BackColor = Color.DarkRed;
+            prestamosBtn.FlatStyle = FlatStyle.Flat;
+            prestamosBtn.Font = new Font("Arial Rounded MT Bold", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            prestamosBtn.ForeColor = Color.White;
+            prestamosBtn.Location = new Point(272, 152);
+            prestamosBtn.Name = "prestamosBtn";
+            prestamosBtn.Size = new Size(241, 28);
+            prestamosBtn.TabIndex = 26;
+            prestamosBtn.Text = "Préstamos a domicilio";
+            prestamosBtn.UseVisualStyleBackColor = false;
+            prestamosBtn.Click += prestamosBtn_Click;
             // 
-            // button2
+            // lecturaBtn
             // 
-            button2.BackColor = Color.DarkRed;
-            button2.FlatStyle = FlatStyle.Flat;
-            button2.Font = new Font("Arial Rounded MT Bold", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            button2.ForeColor = Color.White;
-            button2.Location = new Point(519, 46);
-            button2.Name = "button2";
-            button2.Size = new Size(241, 30);
-            button2.TabIndex = 27;
-            button2.Text = "Fomento al hábito de la lectura";
-            button2.UseVisualStyleBackColor = false;
+            lecturaBtn.BackColor = Color.DarkRed;
+            lecturaBtn.FlatStyle = FlatStyle.Flat;
+            lecturaBtn.Font = new Font("Arial Rounded MT Bold", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            lecturaBtn.ForeColor = Color.White;
+            lecturaBtn.Location = new Point(519, 46);
+            lecturaBtn.Name = "lecturaBtn";
+            lecturaBtn.Size = new Size(241, 30);
+            lecturaBtn.TabIndex = 27;
+            lecturaBtn.Text = "Fomento al hábito de la lectura";
+            lecturaBtn.UseVisualStyleBackColor = false;
+            lecturaBtn.Click += lecturaBtn_Click;
             // 
-            // button3
+            // serviciosDigitalesBtn
             // 
-            button3.BackColor = Color.DarkRed;
-            button3.FlatStyle = FlatStyle.Flat;
-            button3.Font = new Font("Arial Rounded MT Bold", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            button3.ForeColor = Color.White;
-            button3.Location = new Point(519, 116);
-            button3.Name = "button3";
-            button3.Size = new Size(241, 30);
-            button3.TabIndex = 28;
-            button3.Text = "Módulo de servicios digitales";
-            button3.UseVisualStyleBackColor = false;
+            serviciosDigitalesBtn.BackColor = Color.DarkRed;
+            serviciosDigitalesBtn.FlatStyle = FlatStyle.Flat;
+            serviciosDigitalesBtn.Font = new Font("Arial Rounded MT Bold", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            serviciosDigitalesBtn.ForeColor = Color.White;
+            serviciosDigitalesBtn.Location = new Point(519, 116);
+            serviciosDigitalesBtn.Name = "serviciosDigitalesBtn";
+            serviciosDigitalesBtn.Size = new Size(241, 30);
+            serviciosDigitalesBtn.TabIndex = 28;
+            serviciosDigitalesBtn.Text = "Módulo de servicios digitales";
+            serviciosDigitalesBtn.UseVisualStyleBackColor = false;
+            serviciosDigitalesBtn.Click += serviciosDigitalesBtn_Click;
             // 
-            // button5
+            // actividadesBtn
             // 
-            button5.BackColor = Color.DarkRed;
-            button5.FlatStyle = FlatStyle.Flat;
-            button5.Font = new Font("Arial Rounded MT Bold", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            button5.ForeColor = Color.White;
-            button5.Location = new Point(519, 152);
-            button5.Name = "button5";
-            button5.Size = new Size(241, 28);
-            button5.TabIndex = 29;
-            button5.Text = "Actividades artísticas y culturales";
-            button5.UseVisualStyleBackColor = false;
+            actividadesBtn.BackColor = Color.DarkRed;
+            actividadesBtn.FlatStyle = FlatStyle.Flat;
+            actividadesBtn.Font = new Font("Arial Rounded MT Bold", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            actividadesBtn.ForeColor = Color.White;
+            actividadesBtn.Location = new Point(519, 152);
+            actividadesBtn.Name = "actividadesBtn";
+            actividadesBtn.Size = new Size(241, 28);
+            actividadesBtn.TabIndex = 29;
+            actividadesBtn.Text = "Actividades artísticas y culturales";
+            actividadesBtn.UseVisualStyleBackColor = false;
+            actividadesBtn.Click += actividadesBtn_Click;
             // 
-            // button6
+            // observacionesBtn
             // 
-            button6.BackColor = Color.DarkRed;
-            button6.FlatStyle = FlatStyle.Flat;
-            button6.Font = new Font("Arial Rounded MT Bold", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            button6.ForeColor = Color.White;
-            button6.Location = new Point(395, 186);
-            button6.Name = "button6";
-            button6.Size = new Size(241, 28);
-            button6.TabIndex = 30;
-            button6.Text = "Observaciones";
-            button6.UseVisualStyleBackColor = false;
+            observacionesBtn.BackColor = Color.DarkRed;
+            observacionesBtn.FlatStyle = FlatStyle.Flat;
+            observacionesBtn.Font = new Font("Arial Rounded MT Bold", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            observacionesBtn.ForeColor = Color.White;
+            observacionesBtn.Location = new Point(395, 186);
+            observacionesBtn.Name = "observacionesBtn";
+            observacionesBtn.Size = new Size(241, 28);
+            observacionesBtn.TabIndex = 30;
+            observacionesBtn.Text = "Observaciones";
+            observacionesBtn.UseVisualStyleBackColor = false;
+            observacionesBtn.Click += observacionesBtn_Click;
+            // 
+            // pictureBox2
+            // 
+            pictureBox2.Image = Properties.Resources.user_icon;
+            pictureBox2.Location = new Point(26, 4);
+            pictureBox2.Name = "pictureBox2";
+            pictureBox2.Size = new Size(30, 36);
+            pictureBox2.SizeMode = PictureBoxSizeMode.Zoom;
+            pictureBox2.TabIndex = 31;
+            pictureBox2.TabStop = false;
+            // 
+            // usuarioLbl
+            // 
+            usuarioLbl.AutoSize = true;
+            usuarioLbl.Font = new Font("Century Gothic", 12F, FontStyle.Bold | FontStyle.Italic, GraphicsUnit.Point, 0);
+            usuarioLbl.ForeColor = Color.Teal;
+            usuarioLbl.Location = new Point(62, 12);
+            usuarioLbl.Name = "usuarioLbl";
+            usuarioLbl.Size = new Size(67, 21);
+            usuarioLbl.TabIndex = 32;
+            usuarioLbl.Text = "Usuario";
             // 
             // ElegirAccionForm
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(766, 228);
-            Controls.Add(button6);
-            Controls.Add(button5);
-            Controls.Add(button3);
-            Controls.Add(button2);
-            Controls.Add(button4);
-            Controls.Add(button1);
+            Controls.Add(usuarioLbl);
+            Controls.Add(pictureBox2);
+            Controls.Add(observacionesBtn);
+            Controls.Add(actividadesBtn);
+            Controls.Add(serviciosDigitalesBtn);
+            Controls.Add(lecturaBtn);
+            Controls.Add(prestamosBtn);
+            Controls.Add(visitasBtn);
             Controls.Add(registroMaterialesBtn);
             Controls.Add(cerrarSesionBtn);
             Controls.Add(reporteMensualBtn);
@@ -220,6 +252,7 @@
             StartPosition = FormStartPosition.CenterScreen;
             Text = "ElegirAccionForm";
             ((System.ComponentModel.ISupportInitialize)pictureBox1).EndInit();
+            ((System.ComponentModel.ISupportInitialize)pictureBox2).EndInit();
             ResumeLayout(false);
             PerformLayout();
         }
@@ -232,11 +265,13 @@
         private Label label1;
         private PictureBox pictureBox1;
         private Button registroMaterialesBtn;
-        private Button button1;
-        private Button button4;
-        private Button button2;
-        private Button button3;
-        private Button button5;
-        private Button button6;
+        private Button visitasBtn;
+        private Button prestamosBtn;
+        private Button lecturaBtn;
+        private Button serviciosDigitalesBtn;
+        private Button actividadesBtn;
+        private Button observacionesBtn;
+        private PictureBox pictureBox2;
+        private Label usuarioLbl;
     }
 }

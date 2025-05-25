@@ -7,6 +7,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
+using BibliotecaApp.Forms.Acciones;
 
 namespace BibliotecaApp.Forms
 {
@@ -19,6 +20,9 @@ namespace BibliotecaApp.Forms
 
         private void cerrarSesionBtn_Click(object sender, EventArgs e)
         {
+            // string nombre = usuarioTxt.Text;
+
+            MessageBox.Show("¡Adios!");
             LoginForm loginForm = new LoginForm();
             this.Hide();
             loginForm.Show();
@@ -43,6 +47,48 @@ namespace BibliotecaApp.Forms
             RegistroMaterialesForm registroMaterialesForm = new RegistroMaterialesForm();
             this.Hide();
             registroMaterialesForm.Show();
+        }
+
+        private void prestamosBtn_Click(object sender, EventArgs e)
+        {
+            PrestamosDomicilioForm prestamosDomicilioForm = new PrestamosDomicilioForm();
+            this.Hide();
+            prestamosDomicilioForm.Show();
+        }
+
+        private void lecturaBtn_Click(object sender, EventArgs e)
+        {
+            FomentoLecturaForm fomentoLecturaForm = new FomentoLecturaForm();
+            this.Hide();
+            fomentoLecturaForm.Show();
+        }
+
+        private void visitasBtn_Click(object sender, EventArgs e)
+        {
+            VisitasForm visitasForm = new VisitasForm();
+            this.Hide();
+            visitasForm.Show();
+        }
+
+        private void serviciosDigitalesBtn_Click(object sender, EventArgs e)
+        {
+            moduloServiciosDigitalesForm moduloServiciosDigitalesForm = new moduloServiciosDigitalesForm();
+            this.Hide();
+            moduloServiciosDigitalesForm.Show();
+        }
+
+        private void actividadesBtn_Click(object sender, EventArgs e)
+        {
+            ActividadesForm actividadesForm = new ActividadesForm();
+            this.Hide();
+            actividadesForm.Show();
+        }
+
+        private void observacionesBtn_Click(object sender, EventArgs e)
+        {
+            ObservacionesForm observacionesForm = new ObservacionesForm();
+            this.Hide();
+            observacionesForm.Show();
         }
     }
 }

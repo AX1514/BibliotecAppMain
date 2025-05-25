@@ -38,6 +38,7 @@
             textBox8 = new TextBox();
             label2 = new Label();
             volverBtn = new Button();
+            registrarMaterialesBtn = new Button();
             SuspendLayout();
             // 
             // textBox1
@@ -121,7 +122,7 @@
             volverBtn.FlatStyle = FlatStyle.Flat;
             volverBtn.Font = new Font("Arial Rounded MT Bold", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
             volverBtn.ForeColor = Color.White;
-            volverBtn.Location = new Point(915, 12);
+            volverBtn.Location = new Point(12, 12);
             volverBtn.Name = "volverBtn";
             volverBtn.Size = new Size(124, 28);
             volverBtn.TabIndex = 22;
@@ -129,11 +130,25 @@
             volverBtn.UseVisualStyleBackColor = false;
             volverBtn.Click += volverBtn_Click;
             // 
+            // registrarMaterialesBtn
+            // 
+            registrarMaterialesBtn.BackColor = Color.DarkRed;
+            registrarMaterialesBtn.FlatStyle = FlatStyle.Flat;
+            registrarMaterialesBtn.Font = new Font("Arial Rounded MT Bold", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            registrarMaterialesBtn.ForeColor = Color.White;
+            registrarMaterialesBtn.Location = new Point(398, 148);
+            registrarMaterialesBtn.Name = "registrarMaterialesBtn";
+            registrarMaterialesBtn.Size = new Size(187, 34);
+            registrarMaterialesBtn.TabIndex = 34;
+            registrarMaterialesBtn.Text = "Realizar reporte mensual";
+            registrarMaterialesBtn.UseVisualStyleBackColor = false;
+            // 
             // ReporteMensualForm
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(1051, 558);
+            Controls.Add(registrarMaterialesBtn);
             Controls.Add(volverBtn);
             Controls.Add(label2);
             Controls.Add(textBox3);
@@ -164,5 +179,6 @@
         private TextBox textBox8;
         private Label label2;
         private Button volverBtn;
+        private Button registrarMaterialesBtn;
     }
 }

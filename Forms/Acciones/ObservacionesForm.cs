@@ -1,0 +1,27 @@
+﻿using System;
+using System.Collections.Generic;
+using System.ComponentModel;
+using System.Data;
+using System.Drawing;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+using System.Windows.Forms;
+
+namespace BibliotecaApp.Forms.Acciones
+{
+    public partial class ObservacionesForm : Form
+    {
+        public ObservacionesForm()
+        {
+            InitializeComponent();
+        }
+
+        private void volverBtn_Click(object sender, EventArgs e)
+        {
+            ElegirAccionForm elegirAccionForm = new ElegirAccionForm();
+            this.Hide();
+            elegirAccionForm.Show();
+        }
+    }
+}
