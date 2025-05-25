@@ -16,6 +16,7 @@ namespace BibliotecaApp.Forms
         public ElegirAccionForm()
         {
             InitializeComponent();
+            usuarioLbl.Text = $"Bienvenido, usuario";
         }
 
         private void cerrarSesionBtn_Click(object sender, EventArgs e)

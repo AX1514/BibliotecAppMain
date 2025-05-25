@@ -11,12 +11,6 @@ namespace BibliotecaApp
 
         private void iniciarSesionBtn_Click(object sender, EventArgs e)
         {
-            /*
-            string nombre, contraseña;
-            nombre = usuarioTxt.Text;
-            contraseña = contraTxt.Text;
-            */
-
             string nombre = usuarioTxt.Text.Trim();
             string contraseña = contraTxt.Text.Trim();
 
