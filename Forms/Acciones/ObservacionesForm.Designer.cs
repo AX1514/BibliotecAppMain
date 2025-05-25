@@ -29,6 +29,7 @@
         private void InitializeComponent()
         {
             volverBtn = new Button();
+            textBox1 = new TextBox();
             SuspendLayout();
             // 
             // volverBtn
@@ -45,21 +46,31 @@
             volverBtn.UseVisualStyleBackColor = false;
             volverBtn.Click += volverBtn_Click;
             // 
+            // textBox1
+            // 
+            textBox1.Location = new Point(386, 120);
+            textBox1.Name = "textBox1";
+            textBox1.Size = new Size(100, 23);
+            textBox1.TabIndex = 45;
+            // 
             // ObservacionesForm
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(800, 450);
+            Controls.Add(textBox1);
             Controls.Add(volverBtn);
             FormBorderStyle = FormBorderStyle.None;
             Name = "ObservacionesForm";
             StartPosition = FormStartPosition.CenterScreen;
             Text = "ObservacionesForm";
             ResumeLayout(false);
+            PerformLayout();
         }
 
         #endregion
 
         private Button volverBtn;
+        private TextBox textBox1;
     }
 }
