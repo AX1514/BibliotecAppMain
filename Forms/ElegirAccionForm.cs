@@ -90,12 +90,5 @@ namespace BibliotecaApp.Forms
             this.Hide();
             actividadesForm.Show();
         }
-
-        private void observacionesBtn_Click(object sender, EventArgs e)
-        {
-            ObservacionesForm observacionesForm = new ObservacionesForm();
-            this.Hide();
-            observacionesForm.Show();
-        }
     }
 }

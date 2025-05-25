@@ -39,7 +39,6 @@
             lecturaBtn = new Button();
             serviciosDigitalesBtn = new Button();
             actividadesBtn = new Button();
-            observacionesBtn = new Button();
             pictureBox2 = new PictureBox();
             usuarioLbl = new Label();
             ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
@@ -193,20 +192,6 @@
             actividadesBtn.UseVisualStyleBackColor = false;
             actividadesBtn.Click += actividadesBtn_Click;
             // 
-            // observacionesBtn
-            // 
-            observacionesBtn.BackColor = Color.DarkRed;
-            observacionesBtn.FlatStyle = FlatStyle.Flat;
-            observacionesBtn.Font = new Font("Arial Rounded MT Bold", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            observacionesBtn.ForeColor = Color.White;
-            observacionesBtn.Location = new Point(395, 186);
-            observacionesBtn.Name = "observacionesBtn";
-            observacionesBtn.Size = new Size(241, 28);
-            observacionesBtn.TabIndex = 30;
-            observacionesBtn.Text = "Observaciones";
-            observacionesBtn.UseVisualStyleBackColor = false;
-            observacionesBtn.Click += observacionesBtn_Click;
-            // 
             // pictureBox2
             // 
             pictureBox2.Image = Properties.Resources.user_icon;
@@ -232,10 +217,9 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(766, 228);
+            ClientSize = new Size(766, 196);
             Controls.Add(usuarioLbl);
             Controls.Add(pictureBox2);
-            Controls.Add(observacionesBtn);
             Controls.Add(actividadesBtn);
             Controls.Add(serviciosDigitalesBtn);
             Controls.Add(lecturaBtn);
@@ -270,7 +254,6 @@
         private Button lecturaBtn;
         private Button serviciosDigitalesBtn;
         private Button actividadesBtn;
-        private Button observacionesBtn;
         private PictureBox pictureBox2;
         private Label usuarioLbl;
     }

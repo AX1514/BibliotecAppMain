@@ -41,7 +41,11 @@
             label3 = new Label();
             dateTimePicker1 = new DateTimePicker();
             label1 = new Label();
+            textBox7 = new TextBox();
+            label2 = new Label();
+            pictureBox1 = new PictureBox();
             ((System.ComponentModel.ISupportInitialize)coleccionGeneralNum).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
             SuspendLayout();
             // 
             // textBox1
@@ -112,7 +116,7 @@
             registrarMaterialesBtn.FlatStyle = FlatStyle.Flat;
             registrarMaterialesBtn.Font = new Font("Arial Rounded MT Bold", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
             registrarMaterialesBtn.ForeColor = Color.White;
-            registrarMaterialesBtn.Location = new Point(215, 109);
+            registrarMaterialesBtn.Location = new Point(321, 226);
             registrarMaterialesBtn.Name = "registrarMaterialesBtn";
             registrarMaterialesBtn.Size = new Size(197, 34);
             registrarMaterialesBtn.TabIndex = 34;
@@ -132,9 +136,9 @@
             // 
             // coleccionGeneralNum
             // 
-            coleccionGeneralNum.Location = new Point(660, 17);
+            coleccionGeneralNum.Location = new Point(36, 172);
             coleccionGeneralNum.Name = "coleccionGeneralNum";
-            coleccionGeneralNum.Size = new Size(123, 23);
+            coleccionGeneralNum.Size = new Size(150, 23);
             coleccionGeneralNum.TabIndex = 36;
             // 
             // label3
@@ -142,7 +146,7 @@
             label3.AutoSize = true;
             label3.Font = new Font("Bahnschrift", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
             label3.ForeColor = Color.DarkRed;
-            label3.Location = new Point(522, 18);
+            label3.Location = new Point(44, 150);
             label3.Name = "label3";
             label3.Size = new Size(132, 19);
             label3.TabIndex = 37;
@@ -166,11 +170,44 @@
             label1.TabIndex = 39;
             label1.Text = "Fecha";
             // 
+            // textBox7
+            // 
+            textBox7.BorderStyle = BorderStyle.FixedSingle;
+            textBox7.Location = new Point(215, 139);
+            textBox7.Multiline = true;
+            textBox7.Name = "textBox7";
+            textBox7.Size = new Size(400, 81);
+            textBox7.TabIndex = 46;
+            // 
+            // label2
+            // 
+            label2.AutoSize = true;
+            label2.Font = new Font("Bahnschrift", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            label2.ForeColor = Color.DarkRed;
+            label2.Location = new Point(351, 117);
+            label2.Name = "label2";
+            label2.Size = new Size(131, 19);
+            label2.TabIndex = 47;
+            label2.Text = "OBSERVACIONES";
+            // 
+            // pictureBox1
+            // 
+            pictureBox1.Image = Properties.Resources.ayuntamientologo;
+            pictureBox1.Location = new Point(638, 117);
+            pictureBox1.Name = "pictureBox1";
+            pictureBox1.Size = new Size(229, 103);
+            pictureBox1.SizeMode = PictureBoxSizeMode.Zoom;
+            pictureBox1.TabIndex = 48;
+            pictureBox1.TabStop = false;
+            // 
             // ReporteMensualForm
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(879, 157);
+            ClientSize = new Size(879, 272);
+            Controls.Add(pictureBox1);
+            Controls.Add(label2);
+            Controls.Add(textBox7);
             Controls.Add(label1);
             Controls.Add(dateTimePicker1);
             Controls.Add(label3);
@@ -189,6 +226,7 @@
             StartPosition = FormStartPosition.CenterScreen;
             Text = "EntradaDatosForm";
             ((System.ComponentModel.ISupportInitialize)coleccionGeneralNum).EndInit();
+            ((System.ComponentModel.ISupportInitialize)pictureBox1).EndInit();
             ResumeLayout(false);
             PerformLayout();
         }
@@ -208,5 +246,8 @@
         private Label label3;
         private DateTimePicker dateTimePicker1;
         private Label label1;
+        private TextBox textBox7;
+        private Label label2;
+        private PictureBox pictureBox1;
     }
 }
