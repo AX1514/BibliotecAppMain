@@ -37,5 +37,12 @@ namespace BibliotecaApp.Forms
             this.Hide();
             registroAtendidosForm.Show();
         }
+
+        private void registroMaterialesBtn_Click(object sender, EventArgs e)
+        {
+            RegistroMaterialesForm registroMaterialesForm = new RegistroMaterialesForm();
+            this.Hide();
+            registroMaterialesForm.Show();
+        }
     }
 }
