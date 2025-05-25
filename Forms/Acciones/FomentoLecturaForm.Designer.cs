@@ -140,7 +140,7 @@
             registrarLecturaBtn.FlatStyle = FlatStyle.Flat;
             registrarLecturaBtn.Font = new Font("Arial Rounded MT Bold", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
             registrarLecturaBtn.ForeColor = Color.White;
-            registrarLecturaBtn.Location = new Point(387, 139);
+            registrarLecturaBtn.Location = new Point(209, 139);
             registrarLecturaBtn.Name = "registrarLecturaBtn";
             registrarLecturaBtn.Size = new Size(143, 42);
             registrarLecturaBtn.TabIndex = 54;
