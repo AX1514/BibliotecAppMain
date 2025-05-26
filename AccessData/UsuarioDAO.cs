@@ -11,7 +11,7 @@ namespace BibliotecaApp.AccessData
 {
     internal class UsuarioDAO
     {
-        private string connectionString = " server = 127.0.0.1; Database = biblioteca; User Id = root; password = 12345";
+        private string connectionString = "server=127.0.0.1;Database=biblioteca;User Id=root;password=12345";
 
         public bool ValidarUsuario(string usuario, string contraseña, Form currentForm)
         {
@@ -32,12 +32,7 @@ namespace BibliotecaApp.AccessData
                         if (read.Read())
                         {
                             esValido = true;
-                            currentForm.Invoke((MethodInvoker)delegate {
-                                currentForm.Hide();
-                                MessageBox.Show("Bienvenido, " + usuario);
-                                ElegirAccionForm elegirAccionForm = new ElegirAccionForm(usuario);
-                                elegirAccionForm.Show();
-                            });
+                            MessageBox.Show("Bienvenido, " + usuario);
                         }
                         else
                         {
@@ -54,9 +49,26 @@ namespace BibliotecaApp.AccessData
             return esValido;
         }
 
-        public bool RegistrarUsuario(string usuario, string contraseña, Form currentForm)
+        public bool RegistrarUsuario(string usuario, string contraseña)
         {
-            bool registrado = false;
+            using (MySqlConnection con = new MySqlConnection(connectionString))
+            {
+                try
+                {
+                    con.Open();
+                    string sql = "INSERT INTO usuarios (usuario, contrasena) VALUES (@usuario, @contrasena)";
+                    MySqlCommand cmd = new MySqlCommand(sql, con);
+                    cmd.Parameters.AddWithValue("@usuario", usuario.Trim());
+                    cmd.Parameters.AddWithValue("@contrasena", contraseña.Trim());
+
+                    int rowsAffected = cmd.ExecuteNonQuery();
+                    return rowsAffected > 0;
+                }
+                catch (MySqlException ex)
+                {
+                    throw new Exception("Error al registrar usuario: " + ex.Message);
+                }
+            }
         }
     }
 }

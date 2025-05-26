@@ -1,4 +1,5 @@
 using BibliotecaApp.AccessData;
+using BibliotecaApp.Controllers;
 using BibliotecaApp.Forms;
 using MySql.Data.MySqlClient;
 using System.Security.Cryptography.X509Certificates;
@@ -6,9 +7,12 @@ namespace BibliotecaApp
 {
     public partial class LoginForm : Form
     {
+        private readonly AuthController _authController;
+
         public LoginForm()
         {
             InitializeComponent();
+            _authController = new AuthController();
         }
 
         private void iniciarSesionBtn_Click(object sender, EventArgs e)
@@ -16,21 +20,7 @@ namespace BibliotecaApp
             string nombre = usuarioTxt.Text.Trim();
             string contraseña = contraTxt.Text.Trim();
 
-            if (string.IsNullOrEmpty(nombre))
-            {
-                MessageBox.Show("Ingrese un usuario válido.");
-                return;
-            }
-
-            if (string.IsNullOrEmpty(contraseña))
-            {
-                MessageBox.Show("Ingrese una contraseña válida.");
-                return;
-            }
-            // UsuarioDAO
-            UsuarioDAO usuarioDAO = new UsuarioDAO();
-
-            usuarioDAO.ValidarUsuario(nombre, contraseña, this);
+            _authController.IniciarSesion(nombre, contraseña, this);
         }
 
         private void registrarseBtn_Click(object sender, EventArgs e)
