@@ -23,5 +23,12 @@ namespace BibliotecaApp.Forms.Acciones
             this.Hide();
             elegirAccionForm.Show();
         }
+
+        private void registrarLibrosbtn_Click(object sender, EventArgs e)
+        {
+            RegistrarLibrosForm registrarLibros = new RegistrarLibrosForm();
+            this.Hide();
+            registrarLibros.Show();
+        }
     }
 }

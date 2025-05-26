@@ -37,16 +37,17 @@
             nombreLibroTxt = new TextBox();
             label2 = new Label();
             fechaPrestamoDate = new DateTimePicker();
+            registrarLibrosbtn = new Button();
             SuspendLayout();
             // 
             // label6
             // 
             label6.AutoSize = true;
-            label6.Font = new Font("Arial Rounded MT Bold", 14.25F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            label6.Font = new Font("Microsoft Sans Serif", 14.25F, FontStyle.Regular, GraphicsUnit.Point, 0);
             label6.ForeColor = Color.DarkRed;
             label6.Location = new Point(48, 55);
             label6.Name = "label6";
-            label6.Size = new Size(182, 22);
+            label6.Size = new Size(170, 24);
             label6.TabIndex = 46;
             label6.Text = "Nombre del cliente";
             label6.TextAlign = ContentAlignment.MiddleCenter;
@@ -66,7 +67,7 @@
             // 
             registrarPrestamoBtn.BackColor = Color.DarkRed;
             registrarPrestamoBtn.FlatStyle = FlatStyle.Flat;
-            registrarPrestamoBtn.Font = new Font("Arial Rounded MT Bold", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            registrarPrestamoBtn.Font = new Font("Microsoft Sans Serif", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
             registrarPrestamoBtn.ForeColor = Color.White;
             registrarPrestamoBtn.Location = new Point(315, 126);
             registrarPrestamoBtn.Name = "registrarPrestamoBtn";
@@ -79,7 +80,7 @@
             // 
             volverBtn.BackColor = Color.DarkRed;
             volverBtn.FlatStyle = FlatStyle.Flat;
-            volverBtn.Font = new Font("Arial Rounded MT Bold", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            volverBtn.Font = new Font("Microsoft Sans Serif", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
             volverBtn.ForeColor = Color.White;
             volverBtn.Location = new Point(12, 12);
             volverBtn.Name = "volverBtn";
@@ -92,11 +93,11 @@
             // label1
             // 
             label1.AutoSize = true;
-            label1.Font = new Font("Arial Rounded MT Bold", 14.25F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            label1.Font = new Font("Microsoft Sans Serif", 14.25F, FontStyle.Regular, GraphicsUnit.Point, 0);
             label1.ForeColor = Color.DarkRed;
             label1.Location = new Point(315, 55);
             label1.Name = "label1";
-            label1.Size = new Size(162, 22);
+            label1.Size = new Size(151, 24);
             label1.TabIndex = 48;
             label1.Text = "Nombre del libro";
             label1.TextAlign = ContentAlignment.MiddleCenter;
@@ -118,11 +119,11 @@
             // label2
             // 
             label2.AutoSize = true;
-            label2.Font = new Font("Arial Rounded MT Bold", 14.25F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            label2.Font = new Font("Microsoft Sans Serif", 14.25F, FontStyle.Regular, GraphicsUnit.Point, 0);
             label2.ForeColor = Color.DarkRed;
             label2.Location = new Point(565, 55);
             label2.Name = "label2";
-            label2.Size = new Size(185, 22);
+            label2.Size = new Size(174, 24);
             label2.TabIndex = 51;
             label2.Text = "Fecha de préstamo";
             label2.TextAlign = ContentAlignment.MiddleCenter;
@@ -134,11 +135,26 @@
             fechaPrestamoDate.Size = new Size(230, 23);
             fechaPrestamoDate.TabIndex = 52;
             // 
+            // registrarLibrosbtn
+            // 
+            registrarLibrosbtn.BackColor = Color.DarkRed;
+            registrarLibrosbtn.FlatStyle = FlatStyle.Flat;
+            registrarLibrosbtn.Font = new Font("Microsoft Sans Serif", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            registrarLibrosbtn.ForeColor = Color.White;
+            registrarLibrosbtn.Location = new Point(48, 126);
+            registrarLibrosbtn.Name = "registrarLibrosbtn";
+            registrarLibrosbtn.Size = new Size(182, 31);
+            registrarLibrosbtn.TabIndex = 53;
+            registrarLibrosbtn.Text = "Registrar libros";
+            registrarLibrosbtn.UseVisualStyleBackColor = false;
+            registrarLibrosbtn.Click += registrarLibrosbtn_Click;
+            // 
             // PrestamosDomicilioForm
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(790, 174);
+            Controls.Add(registrarLibrosbtn);
             Controls.Add(fechaPrestamoDate);
             Controls.Add(label2);
             Controls.Add(nombreLibroTxt);
@@ -166,5 +182,6 @@
         private TextBox nombreLibroTxt;
         private Label label2;
         private DateTimePicker fechaPrestamoDate;
+        private Button registrarLibrosbtn;
     }
 }

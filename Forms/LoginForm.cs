@@ -1,5 +1,6 @@
 using BibliotecaApp.Forms;
 using MySql.Data.MySqlClient;
+using System.Security.Cryptography.X509Certificates;
 namespace BibliotecaApp
 {
     public partial class LoginForm : Form
@@ -26,7 +27,6 @@ namespace BibliotecaApp
                 return;
             }
 
-            // ERROR CONEXIÓN A DB
             MySqlConnection con = new MySqlConnection("server = 127.0.0.1; Database = biblioteca; User Id = root; password = 12345");
             try
             {
