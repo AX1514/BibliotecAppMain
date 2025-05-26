@@ -1,3 +1,4 @@
+using BibliotecaApp.AccessData;
 using BibliotecaApp.Forms;
 using MySql.Data.MySqlClient;
 using System.Security.Cryptography.X509Certificates;
@@ -26,37 +27,10 @@ namespace BibliotecaApp
                 MessageBox.Show("Ingrese una contraseña válida.");
                 return;
             }
+            // UsuarioDAO
+            UsuarioDAO usuarioDAO = new UsuarioDAO();
 
-            MySqlConnection con = new MySqlConnection("server = 127.0.0.1; Database = biblioteca; User Id = root; password = 12345");
-            try
-            {
-                con.Open();
-                string sql = "SELECT usuario, contrasena FROM usuarios WHERE usuario = @usuario AND contrasena = @contrasena";
-                MySqlCommand cmd = new MySqlCommand(sql, con);
-                cmd.Parameters.AddWithValue("@usuario", nombre);
-                cmd.Parameters.AddWithValue("@contrasena", contraseña);
-
-                MySqlDataReader read = cmd.ExecuteReader();
-                if (read.Read())
-                {
-                    this.Hide();
-                    MessageBox.Show("Bienvenido, " + nombre);
-                    ElegirAccionForm elegirAccionForm = new ElegirAccionForm(nombre); // Pasa el nombre
-                    elegirAccionForm.Show();
-                }
-                else
-                {
-                    MessageBox.Show("Usuario o contraseña incorrectos.");
-                }
-            }
-            catch (MySqlException ex)
-            {
-                MessageBox.Show("Error: " + ex.Message);
-            }
-            finally
-            {
-                con.Close();
-            }
+            usuarioDAO.ValidarUsuario(nombre, contraseña, this);
         }
 
         private void registrarseBtn_Click(object sender, EventArgs e)

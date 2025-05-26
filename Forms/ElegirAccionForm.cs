@@ -8,6 +8,7 @@ using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
 using BibliotecaApp.Forms.Acciones;
+using BibliotecaApp.Models;
 
 namespace BibliotecaApp.Forms
 {
@@ -91,9 +92,10 @@ namespace BibliotecaApp.Forms
             actividadesForm.Show();
         }
 
-        private void ElegirAccionForm_Load(object sender, EventArgs e)
+        // Explicación profesor - Similar a "session_start();" de PHP
+       /* private void ElegirAccionForm_Load(object sender, EventArgs e)
         {
-            usuarioLbl.Text = Session.Usuario.Nombre;
-        }
+            usuarioLbl.Text = Usuario.
+        }*/
     }
 }

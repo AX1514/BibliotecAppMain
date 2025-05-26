@@ -235,7 +235,7 @@
             Name = "ElegirAccionForm";
             StartPosition = FormStartPosition.CenterScreen;
             Text = "ElegirAccionForm";
-            Load += ElegirAccionForm_Load;
+            // Load += ElegirAccionForm_Load;
             ((System.ComponentModel.ISupportInitialize)pictureBox1).EndInit();
             ((System.ComponentModel.ISupportInitialize)pictureBox2).EndInit();
             ResumeLayout(false);
