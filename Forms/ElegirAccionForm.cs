@@ -90,5 +90,10 @@ namespace BibliotecaApp.Forms
             this.Hide();
             actividadesForm.Show();
         }
+
+        private void ElegirAccionForm_Load(object sender, EventArgs e)
+        {
+            usuarioLbl.Text = Session.Usuario.Nombre;
+        }
     }
 }

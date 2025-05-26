@@ -49,7 +49,7 @@
             // 
             cerrarSesionBtn.BackColor = Color.DarkRed;
             cerrarSesionBtn.FlatStyle = FlatStyle.Flat;
-            cerrarSesionBtn.Font = new Font("Arial Rounded MT Bold", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            cerrarSesionBtn.Font = new Font("Microsoft Sans Serif", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
             cerrarSesionBtn.ForeColor = Color.White;
             cerrarSesionBtn.Location = new Point(458, 12);
             cerrarSesionBtn.Name = "cerrarSesionBtn";
@@ -63,7 +63,7 @@
             // 
             reporteMensualBtn.BackColor = Color.DarkRed;
             reporteMensualBtn.FlatStyle = FlatStyle.Flat;
-            reporteMensualBtn.Font = new Font("Arial Rounded MT Bold", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            reporteMensualBtn.Font = new Font("Microsoft Sans Serif", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
             reporteMensualBtn.ForeColor = Color.White;
             reporteMensualBtn.Location = new Point(272, 46);
             reporteMensualBtn.Name = "reporteMensualBtn";
@@ -77,7 +77,7 @@
             // 
             RegistroVisitasBtn.BackColor = Color.DarkRed;
             RegistroVisitasBtn.FlatStyle = FlatStyle.Flat;
-            RegistroVisitasBtn.Font = new Font("Arial Rounded MT Bold", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            RegistroVisitasBtn.Font = new Font("Microsoft Sans Serif", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
             RegistroVisitasBtn.ForeColor = Color.White;
             RegistroVisitasBtn.Location = new Point(272, 80);
             RegistroVisitasBtn.Name = "RegistroVisitasBtn";
@@ -90,11 +90,11 @@
             // label1
             // 
             label1.AutoSize = true;
-            label1.Font = new Font("Arial Rounded MT Bold", 14.25F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            label1.Font = new Font("Microsoft Sans Serif", 14.25F, FontStyle.Regular, GraphicsUnit.Point, 0);
             label1.ForeColor = Color.DarkRed;
             label1.Location = new Point(68, 152);
             label1.Name = "label1";
-            label1.Size = new Size(129, 22);
+            label1.Size = new Size(120, 24);
             label1.TabIndex = 18;
             label1.Text = "Elegir acción";
             // 
@@ -112,7 +112,7 @@
             // 
             registroMaterialesBtn.BackColor = Color.DarkRed;
             registroMaterialesBtn.FlatStyle = FlatStyle.Flat;
-            registroMaterialesBtn.Font = new Font("Arial Rounded MT Bold", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            registroMaterialesBtn.Font = new Font("Microsoft Sans Serif", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
             registroMaterialesBtn.ForeColor = Color.White;
             registroMaterialesBtn.Location = new Point(272, 116);
             registroMaterialesBtn.Name = "registroMaterialesBtn";
@@ -126,7 +126,7 @@
             // 
             visitasBtn.BackColor = Color.DarkRed;
             visitasBtn.FlatStyle = FlatStyle.Flat;
-            visitasBtn.Font = new Font("Arial Rounded MT Bold", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            visitasBtn.Font = new Font("Microsoft Sans Serif", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
             visitasBtn.ForeColor = Color.White;
             visitasBtn.Location = new Point(519, 80);
             visitasBtn.Name = "visitasBtn";
@@ -140,7 +140,7 @@
             // 
             prestamosBtn.BackColor = Color.DarkRed;
             prestamosBtn.FlatStyle = FlatStyle.Flat;
-            prestamosBtn.Font = new Font("Arial Rounded MT Bold", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            prestamosBtn.Font = new Font("Microsoft Sans Serif", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
             prestamosBtn.ForeColor = Color.White;
             prestamosBtn.Location = new Point(272, 152);
             prestamosBtn.Name = "prestamosBtn";
@@ -154,7 +154,7 @@
             // 
             lecturaBtn.BackColor = Color.DarkRed;
             lecturaBtn.FlatStyle = FlatStyle.Flat;
-            lecturaBtn.Font = new Font("Arial Rounded MT Bold", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            lecturaBtn.Font = new Font("Microsoft Sans Serif", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
             lecturaBtn.ForeColor = Color.White;
             lecturaBtn.Location = new Point(519, 46);
             lecturaBtn.Name = "lecturaBtn";
@@ -168,7 +168,7 @@
             // 
             serviciosDigitalesBtn.BackColor = Color.DarkRed;
             serviciosDigitalesBtn.FlatStyle = FlatStyle.Flat;
-            serviciosDigitalesBtn.Font = new Font("Arial Rounded MT Bold", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            serviciosDigitalesBtn.Font = new Font("Microsoft Sans Serif", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
             serviciosDigitalesBtn.ForeColor = Color.White;
             serviciosDigitalesBtn.Location = new Point(519, 116);
             serviciosDigitalesBtn.Name = "serviciosDigitalesBtn";
@@ -182,7 +182,7 @@
             // 
             actividadesBtn.BackColor = Color.DarkRed;
             actividadesBtn.FlatStyle = FlatStyle.Flat;
-            actividadesBtn.Font = new Font("Arial Rounded MT Bold", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            actividadesBtn.Font = new Font("Microsoft Sans Serif", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
             actividadesBtn.ForeColor = Color.White;
             actividadesBtn.Location = new Point(519, 152);
             actividadesBtn.Name = "actividadesBtn";
@@ -205,11 +205,11 @@
             // usuarioLbl
             // 
             usuarioLbl.AutoSize = true;
-            usuarioLbl.Font = new Font("Century Gothic", 12F, FontStyle.Bold | FontStyle.Italic, GraphicsUnit.Point, 0);
+            usuarioLbl.Font = new Font("Microsoft Sans Serif", 12F, FontStyle.Bold | FontStyle.Italic, GraphicsUnit.Point, 0);
             usuarioLbl.ForeColor = Color.Teal;
             usuarioLbl.Location = new Point(62, 12);
             usuarioLbl.Name = "usuarioLbl";
-            usuarioLbl.Size = new Size(67, 21);
+            usuarioLbl.Size = new Size(71, 20);
             usuarioLbl.TabIndex = 32;
             usuarioLbl.Text = "Usuario";
             // 
@@ -235,6 +235,7 @@
             Name = "ElegirAccionForm";
             StartPosition = FormStartPosition.CenterScreen;
             Text = "ElegirAccionForm";
+            Load += ElegirAccionForm_Load;
             ((System.ComponentModel.ISupportInitialize)pictureBox1).EndInit();
             ((System.ComponentModel.ISupportInitialize)pictureBox2).EndInit();
             ResumeLayout(false);
