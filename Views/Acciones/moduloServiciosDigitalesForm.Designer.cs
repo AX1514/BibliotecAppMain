@@ -107,9 +107,9 @@
             // pictureBox1
             // 
             pictureBox1.Image = Properties.Resources.ayuntamientologo;
-            pictureBox1.Location = new Point(925, 12);
+            pictureBox1.Location = new Point(908, 12);
             pictureBox1.Name = "pictureBox1";
-            pictureBox1.Size = new Size(217, 101);
+            pictureBox1.Size = new Size(234, 101);
             pictureBox1.SizeMode = PictureBoxSizeMode.Zoom;
             pictureBox1.TabIndex = 110;
             pictureBox1.TabStop = false;
@@ -118,7 +118,7 @@
             // 
             label13.AutoSize = true;
             label13.Font = new Font("Microsoft Sans Serif", 12F, FontStyle.Italic, GraphicsUnit.Point, 0);
-            label13.Location = new Point(325, 288);
+            label13.Location = new Point(321, 248);
             label13.Name = "label13";
             label13.Size = new Size(71, 20);
             label13.TabIndex = 109;
@@ -128,7 +128,7 @@
             // 
             label12.AutoSize = true;
             label12.Font = new Font("Microsoft Sans Serif", 12F, FontStyle.Italic, GraphicsUnit.Point, 0);
-            label12.Location = new Point(439, 287);
+            label12.Location = new Point(435, 247);
             label12.Name = "label12";
             label12.Size = new Size(72, 20);
             label12.TabIndex = 108;
@@ -139,7 +139,7 @@
             label11.AutoSize = true;
             label11.Font = new Font("Bahnschrift", 14.25F, FontStyle.Underline, GraphicsUnit.Point, 0);
             label11.ForeColor = Color.DarkRed;
-            label11.Location = new Point(192, 284);
+            label11.Location = new Point(188, 244);
             label11.Name = "label11";
             label11.Size = new Size(86, 23);
             label11.TabIndex = 107;
@@ -150,7 +150,7 @@
             label10.AutoSize = true;
             label10.Font = new Font("Microsoft Sans Serif", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
             label10.ForeColor = Color.DarkRed;
-            label10.Location = new Point(93, 252);
+            label10.Location = new Point(89, 212);
             label10.Name = "label10";
             label10.Size = new Size(175, 20);
             label10.TabIndex = 106;
@@ -161,7 +161,7 @@
             label9.AutoSize = true;
             label9.Font = new Font("Microsoft Sans Serif", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
             label9.ForeColor = Color.DarkRed;
-            label9.Location = new Point(19, 226);
+            label9.Location = new Point(15, 186);
             label9.Name = "label9";
             label9.Size = new Size(241, 20);
             label9.TabIndex = 105;
@@ -172,7 +172,7 @@
             label8.AutoSize = true;
             label8.Font = new Font("Microsoft Sans Serif", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
             label8.ForeColor = Color.DarkRed;
-            label8.Location = new Point(2, 197);
+            label8.Location = new Point(-2, 157);
             label8.Name = "label8";
             label8.Size = new Size(256, 20);
             label8.TabIndex = 104;
@@ -183,7 +183,7 @@
             label7.AutoSize = true;
             label7.Font = new Font("Microsoft Sans Serif", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
             label7.ForeColor = Color.DarkRed;
-            label7.Location = new Point(65, 168);
+            label7.Location = new Point(61, 128);
             label7.Name = "label7";
             label7.Size = new Size(198, 20);
             label7.TabIndex = 103;
@@ -194,7 +194,7 @@
             label6.AutoSize = true;
             label6.Font = new Font("Microsoft Sans Serif", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
             label6.ForeColor = Color.DarkRed;
-            label6.Location = new Point(51, 139);
+            label6.Location = new Point(47, 99);
             label6.Name = "label6";
             label6.Size = new Size(210, 20);
             label6.TabIndex = 102;
@@ -202,56 +202,56 @@
             // 
             // numericUpDown7
             // 
-            numericUpDown7.Location = new Point(418, 255);
+            numericUpDown7.Location = new Point(414, 215);
             numericUpDown7.Name = "numericUpDown7";
             numericUpDown7.Size = new Size(115, 23);
             numericUpDown7.TabIndex = 101;
             // 
             // numericUpDown8
             // 
-            numericUpDown8.Location = new Point(297, 255);
+            numericUpDown8.Location = new Point(293, 215);
             numericUpDown8.Name = "numericUpDown8";
             numericUpDown8.Size = new Size(115, 23);
             numericUpDown8.TabIndex = 100;
             // 
             // numericUpDown5
             // 
-            numericUpDown5.Location = new Point(418, 226);
+            numericUpDown5.Location = new Point(414, 186);
             numericUpDown5.Name = "numericUpDown5";
             numericUpDown5.Size = new Size(115, 23);
             numericUpDown5.TabIndex = 99;
             // 
             // numericUpDown6
             // 
-            numericUpDown6.Location = new Point(297, 226);
+            numericUpDown6.Location = new Point(293, 186);
             numericUpDown6.Name = "numericUpDown6";
             numericUpDown6.Size = new Size(115, 23);
             numericUpDown6.TabIndex = 98;
             // 
             // numericUpDown3
             // 
-            numericUpDown3.Location = new Point(418, 197);
+            numericUpDown3.Location = new Point(414, 157);
             numericUpDown3.Name = "numericUpDown3";
             numericUpDown3.Size = new Size(115, 23);
             numericUpDown3.TabIndex = 97;
             // 
             // numericUpDown4
             // 
-            numericUpDown4.Location = new Point(297, 197);
+            numericUpDown4.Location = new Point(293, 157);
             numericUpDown4.Name = "numericUpDown4";
             numericUpDown4.Size = new Size(115, 23);
             numericUpDown4.TabIndex = 96;
             // 
             // numericUpDown1
             // 
-            numericUpDown1.Location = new Point(418, 168);
+            numericUpDown1.Location = new Point(414, 128);
             numericUpDown1.Name = "numericUpDown1";
             numericUpDown1.Size = new Size(115, 23);
             numericUpDown1.TabIndex = 95;
             // 
             // numericUpDown2
             // 
-            numericUpDown2.Location = new Point(297, 168);
+            numericUpDown2.Location = new Point(293, 128);
             numericUpDown2.Name = "numericUpDown2";
             numericUpDown2.Size = new Size(115, 23);
             numericUpDown2.TabIndex = 94;
@@ -261,7 +261,7 @@
             label4.AutoSize = true;
             label4.Font = new Font("Microsoft Sans Serif", 14.25F, FontStyle.Italic | FontStyle.Underline, GraphicsUnit.Point, 0);
             label4.ForeColor = Color.DarkRed;
-            label4.Location = new Point(925, 148);
+            label4.Location = new Point(908, 116);
             label4.Name = "label4";
             label4.Size = new Size(234, 72);
             label4.TabIndex = 93;
@@ -272,7 +272,7 @@
             // 
             totalVisitasLbl.AutoSize = true;
             totalVisitasLbl.Font = new Font("Microsoft Sans Serif", 12F, FontStyle.Italic, GraphicsUnit.Point, 0);
-            totalVisitasLbl.Location = new Point(1015, 229);
+            totalVisitasLbl.Location = new Point(998, 191);
             totalVisitasLbl.Name = "totalVisitasLbl";
             totalVisitasLbl.Size = new Size(59, 20);
             totalVisitasLbl.TabIndex = 92;
@@ -284,7 +284,7 @@
             registrarLecturaBtn.FlatStyle = FlatStyle.Flat;
             registrarLecturaBtn.Font = new Font("Microsoft Sans Serif", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
             registrarLecturaBtn.ForeColor = Color.White;
-            registrarLecturaBtn.Location = new Point(346, 313);
+            registrarLecturaBtn.Location = new Point(342, 273);
             registrarLecturaBtn.Name = "registrarLecturaBtn";
             registrarLecturaBtn.Size = new Size(143, 42);
             registrarLecturaBtn.TabIndex = 91;
@@ -296,7 +296,7 @@
             label2.AutoSize = true;
             label2.Font = new Font("Microsoft Sans Serif", 14.25F, FontStyle.Regular, GraphicsUnit.Point, 0);
             label2.ForeColor = Color.DarkRed;
-            label2.Location = new Point(439, 114);
+            label2.Location = new Point(435, 74);
             label2.Name = "label2";
             label2.Size = new Size(78, 24);
             label2.TabIndex = 90;
@@ -307,7 +307,7 @@
             label1.AutoSize = true;
             label1.Font = new Font("Microsoft Sans Serif", 14.25F, FontStyle.Regular, GraphicsUnit.Point, 0);
             label1.ForeColor = Color.DarkRed;
-            label1.Location = new Point(309, 115);
+            label1.Location = new Point(305, 75);
             label1.Name = "label1";
             label1.Size = new Size(88, 24);
             label1.TabIndex = 89;
@@ -315,14 +315,14 @@
             // 
             // mujeresNum
             // 
-            mujeresNum.Location = new Point(418, 139);
+            mujeresNum.Location = new Point(414, 99);
             mujeresNum.Name = "mujeresNum";
             mujeresNum.Size = new Size(115, 23);
             mujeresNum.TabIndex = 88;
             // 
             // hombresNum
             // 
-            hombresNum.Location = new Point(297, 139);
+            hombresNum.Location = new Point(293, 99);
             hombresNum.Name = "hombresNum";
             hombresNum.Size = new Size(115, 23);
             hombresNum.TabIndex = 87;
@@ -343,7 +343,7 @@
             label3.AutoSize = true;
             label3.Font = new Font("Microsoft Sans Serif", 14.25F, FontStyle.Italic, GraphicsUnit.Point, 0);
             label3.ForeColor = Color.DarkRed;
-            label3.Location = new Point(364, 89);
+            label3.Location = new Point(360, 49);
             label3.Name = "label3";
             label3.Size = new Size(95, 24);
             label3.TabIndex = 85;
@@ -351,70 +351,70 @@
             // 
             // numericUpDown9
             // 
-            numericUpDown9.Location = new Point(570, 255);
+            numericUpDown9.Location = new Point(566, 215);
             numericUpDown9.Name = "numericUpDown9";
             numericUpDown9.Size = new Size(115, 23);
             numericUpDown9.TabIndex = 116;
             // 
             // numericUpDown10
             // 
-            numericUpDown10.Location = new Point(570, 226);
+            numericUpDown10.Location = new Point(566, 186);
             numericUpDown10.Name = "numericUpDown10";
             numericUpDown10.Size = new Size(115, 23);
             numericUpDown10.TabIndex = 115;
             // 
             // numericUpDown11
             // 
-            numericUpDown11.Location = new Point(570, 197);
+            numericUpDown11.Location = new Point(566, 157);
             numericUpDown11.Name = "numericUpDown11";
             numericUpDown11.Size = new Size(115, 23);
             numericUpDown11.TabIndex = 114;
             // 
             // numericUpDown12
             // 
-            numericUpDown12.Location = new Point(570, 168);
+            numericUpDown12.Location = new Point(566, 128);
             numericUpDown12.Name = "numericUpDown12";
             numericUpDown12.Size = new Size(115, 23);
             numericUpDown12.TabIndex = 113;
             // 
             // numericUpDown13
             // 
-            numericUpDown13.Location = new Point(570, 139);
+            numericUpDown13.Location = new Point(566, 99);
             numericUpDown13.Name = "numericUpDown13";
             numericUpDown13.Size = new Size(115, 23);
             numericUpDown13.TabIndex = 112;
             // 
             // numericUpDown14
             // 
-            numericUpDown14.Location = new Point(748, 253);
+            numericUpDown14.Location = new Point(735, 215);
             numericUpDown14.Name = "numericUpDown14";
             numericUpDown14.Size = new Size(115, 23);
             numericUpDown14.TabIndex = 122;
             // 
             // numericUpDown15
             // 
-            numericUpDown15.Location = new Point(748, 226);
+            numericUpDown15.Location = new Point(735, 188);
             numericUpDown15.Name = "numericUpDown15";
             numericUpDown15.Size = new Size(115, 23);
             numericUpDown15.TabIndex = 121;
             // 
             // numericUpDown16
             // 
-            numericUpDown16.Location = new Point(748, 197);
+            numericUpDown16.Location = new Point(735, 159);
             numericUpDown16.Name = "numericUpDown16";
             numericUpDown16.Size = new Size(115, 23);
             numericUpDown16.TabIndex = 120;
             // 
             // numericUpDown17
             // 
-            numericUpDown17.Location = new Point(748, 168);
+            numericUpDown17.Location = new Point(735, 130);
             numericUpDown17.Name = "numericUpDown17";
             numericUpDown17.Size = new Size(115, 23);
             numericUpDown17.TabIndex = 119;
             // 
             // numericUpDown18
             // 
-            numericUpDown18.Location = new Point(748, 139);
+            numericUpDown18.Location = new Point(735, 101);
             numericUpDown18.Name = "numericUpDown18";
             numericUpDown18.Size = new Size(115, 23);
             numericUpDown18.TabIndex = 118;
@@ -424,7 +424,7 @@
             label14.AutoSize = true;
             label14.Font = new Font("Microsoft Sans Serif", 14.25F, FontStyle.Regular, GraphicsUnit.Point, 0);
             label14.ForeColor = Color.DarkRed;
-            label14.Location = new Point(550, 115);
+            label14.Location = new Point(546, 75);
             label14.Name = "label14";
             label14.Size = new Size(159, 24);
             label14.TabIndex = 123;
@@ -435,7 +435,7 @@
             label16.AutoSize = true;
             label16.Font = new Font("Microsoft Sans Serif", 14.25F, FontStyle.Regular, GraphicsUnit.Point, 0);
             label16.ForeColor = Color.DarkRed;
-            label16.Location = new Point(724, 112);
+            label16.Location = new Point(711, 75);
             label16.Name = "label16";
             label16.Size = new Size(171, 24);
             label16.TabIndex = 124;
@@ -445,7 +445,7 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(1180, 450);
+            ClientSize = new Size(1153, 324);
             Controls.Add(label16);
             Controls.Add(label14);
             Controls.Add(numericUpDown14);
