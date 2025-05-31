@@ -13,7 +13,7 @@ namespace BibliotecaApp.Forms.Acciones
 {
     public partial class FomentoLecturaForm : Form
     {
-        private string connectionString = "Server=localhost;Database=biblioteca;Uid=root;Pwd=12345;";
+        private string connectionString = "Server = localhost; Database = biblioteca; Uid = root; Password = 12345;";
 
         public FomentoLecturaForm()
         {
@@ -42,7 +42,7 @@ namespace BibliotecaApp.Forms.Acciones
 
                     ClearTables(connection);
 
-                    // Insertar los datos para cada rango de edad - Adair
+                    // Insertar los datos para cada rango de edad
                     InsertarDatosRangoEdad(connection, "Fomento_AdultosM_60",
                         numAdultos60Actividades.Value, numAdultos60Hombres.Value, numAdultos60Mujeres.Value);
 
@@ -58,6 +58,9 @@ namespace BibliotecaApp.Forms.Acciones
                     InsertarDatosRangoEdad(connection, "Fomento_Niños0_12",
                         numNinos012Actividades.Value, numNinos012Hombres.Value, numNinos012Mujeres.Value);
 
+                    // Actualizar los totales en la interfaz
+                    ActualizarTotalesInterfaz(connection);
+
                     MessageBox.Show("Datos guardados correctamente en MySQL", "Éxito",
                         MessageBoxButtons.OK, MessageBoxIcon.Information);
                 }
@@ -66,6 +69,26 @@ namespace BibliotecaApp.Forms.Acciones
             {
                 MessageBox.Show($"Error al guardar datos: {ex.Message}", "Error",
                     MessageBoxButtons.OK, MessageBoxIcon.Error);
+            }
+        }
+
+        private void ActualizarTotalesInterfaz(MySqlConnection connection)
+        {
+            string query = "SELECT Totales_Hombres, Totales_Mujeres FROM Fomento_Totales";
+            using (MySqlCommand cmd = new MySqlCommand(query, connection))
+            {
+                using (MySqlDataReader reader = cmd.ExecuteReader())
+                {
+                    if (reader.Read())
+                    {
+                        // Actualizar los controles de la interfaz con los totales
+                        // (Asumo que tienes labels para mostrar los totales)
+                        lblTotalActividades.Text = reader["Totales_Hombres"].ToString();
+                        lblTotalMujeres.Text = reader["Totales_Mujeres"].ToString();
+                        lblTotalGeneral.Text = (Convert.ToInt32(reader["Totales_Hombres"]) +
+                                              Convert.ToInt32(reader["Totales_Mujeres"])).ToString();
+                    }
+                }
             }
         }
 

@@ -30,8 +30,8 @@
         {
             volverBtn = new Button();
             pictureBox1 = new PictureBox();
-            label13 = new Label();
-            label12 = new Label();
+            lblTotalHombres = new Label();
+            lblTotalMujeres = new Label();
             label11 = new Label();
             label10 = new Label();
             label9 = new Label();
@@ -59,7 +59,8 @@
             numAdultos3059Actividades = new NumericUpDown();
             numAdultos60Actividades = new NumericUpDown();
             label14 = new Label();
-            label15 = new Label();
+            lblTotalActividades = new Label();
+            lblTotalGeneral = new Label();
             ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
             ((System.ComponentModel.ISupportInitialize)numNinos012Mujeres).BeginInit();
             ((System.ComponentModel.ISupportInitialize)numNinos012Hombres).BeginInit();
@@ -102,25 +103,25 @@
             pictureBox1.TabIndex = 110;
             pictureBox1.TabStop = false;
             // 
-            // label13
+            // lblTotalHombres
             // 
-            label13.AutoSize = true;
-            label13.Font = new Font("Century Gothic", 12F, FontStyle.Italic, GraphicsUnit.Point, 0);
-            label13.Location = new Point(436, 237);
-            label13.Name = "label13";
-            label13.Size = new Size(69, 19);
-            label13.TabIndex = 109;
-            label13.Text = "TOTAL H";
+            lblTotalHombres.AutoSize = true;
+            lblTotalHombres.Font = new Font("Century Gothic", 12F, FontStyle.Italic, GraphicsUnit.Point, 0);
+            lblTotalHombres.Location = new Point(436, 237);
+            lblTotalHombres.Name = "lblTotalHombres";
+            lblTotalHombres.Size = new Size(69, 19);
+            lblTotalHombres.TabIndex = 109;
+            lblTotalHombres.Text = "TOTAL H";
             // 
-            // label12
+            // lblTotalMujeres
             // 
-            label12.AutoSize = true;
-            label12.Font = new Font("Century Gothic", 12F, FontStyle.Italic, GraphicsUnit.Point, 0);
-            label12.Location = new Point(554, 237);
-            label12.Name = "label12";
-            label12.Size = new Size(73, 19);
-            label12.TabIndex = 108;
-            label12.Text = "TOTAL M";
+            lblTotalMujeres.AutoSize = true;
+            lblTotalMujeres.Font = new Font("Century Gothic", 12F, FontStyle.Italic, GraphicsUnit.Point, 0);
+            lblTotalMujeres.Location = new Point(554, 237);
+            lblTotalMujeres.Name = "lblTotalMujeres";
+            lblTotalMujeres.Size = new Size(73, 19);
+            lblTotalMujeres.TabIndex = 108;
+            lblTotalMujeres.Text = "TOTAL M";
             // 
             // label11
             // 
@@ -362,22 +363,33 @@
             label14.TabIndex = 116;
             label14.Text = "Actividades";
             // 
-            // label15
+            // lblTotalActividades
             // 
-            label15.AutoSize = true;
-            label15.Font = new Font("Century Gothic", 12F, FontStyle.Italic, GraphicsUnit.Point, 0);
-            label15.Location = new Point(316, 237);
-            label15.Name = "label15";
-            label15.Size = new Size(70, 19);
-            label15.TabIndex = 117;
-            label15.Text = "TOTAL A";
+            lblTotalActividades.AutoSize = true;
+            lblTotalActividades.Font = new Font("Century Gothic", 12F, FontStyle.Italic, GraphicsUnit.Point, 0);
+            lblTotalActividades.Location = new Point(316, 237);
+            lblTotalActividades.Name = "lblTotalActividades";
+            lblTotalActividades.Size = new Size(70, 19);
+            lblTotalActividades.TabIndex = 117;
+            lblTotalActividades.Text = "TOTAL A";
+            // 
+            // lblTotalGeneral
+            // 
+            lblTotalGeneral.AutoSize = true;
+            lblTotalGeneral.Font = new Font("Century Gothic", 12F, FontStyle.Italic, GraphicsUnit.Point, 0);
+            lblTotalGeneral.Location = new Point(748, 236);
+            lblTotalGeneral.Name = "lblTotalGeneral";
+            lblTotalGeneral.Size = new Size(73, 19);
+            lblTotalGeneral.TabIndex = 118;
+            lblTotalGeneral.Text = "TOTAL M";
             // 
             // FomentoLecturaForm
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(906, 318);
-            Controls.Add(label15);
+            Controls.Add(lblTotalGeneral);
+            Controls.Add(lblTotalActividades);
             Controls.Add(label14);
             Controls.Add(numNinos012Actividades);
             Controls.Add(numAdolescentes1317Actividades);
@@ -385,8 +397,8 @@
             Controls.Add(numAdultos3059Actividades);
             Controls.Add(numAdultos60Actividades);
             Controls.Add(pictureBox1);
-            Controls.Add(label13);
-            Controls.Add(label12);
+            Controls.Add(lblTotalHombres);
+            Controls.Add(lblTotalMujeres);
             Controls.Add(label11);
             Controls.Add(label10);
             Controls.Add(label9);
@@ -437,8 +449,8 @@
 
         private Button volverBtn;
         private PictureBox pictureBox1;
-        private Label label13;
-        private Label label12;
+        private Label lblTotalHombres;
+        private Label lblTotalMujeres;
         private Label label11;
         private Label label10;
         private Label label9;
@@ -466,6 +478,7 @@
         private NumericUpDown numAdultos3059Actividades;
         private NumericUpDown numAdultos60Actividades;
         private Label label14;
-        private Label label15;
+        private Label lblTotalActividades;
+        private Label lblTotalGeneral;
     }
 }
