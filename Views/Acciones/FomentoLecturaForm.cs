@@ -40,15 +40,14 @@ namespace BibliotecaApp.Forms.Acciones
                 {
                     connection.Open();
 
-                    // Limpiar tablas antes de insertar nuevos datos
                     ClearTables(connection);
 
-                    // Insertar datos para cada rango de edad
+                    // Insertar los datos para cada rango de edad - Adair
                     InsertarDatosRangoEdad(connection, "Fomento_AdultosM_60",
                         numAdultos60Actividades.Value, numAdultos60Hombres.Value, numAdultos60Mujeres.Value);
 
                     InsertarDatosRangoEdad(connection, "Fomento_Adultos30_59",
-                        numAdultos3059Actividades.Value, numAdultos3059Hombres.Value, numAdultos3059Hombres.Value);
+                        numAdultos3059Actividades.Value, numAdultos3059Hombres.Value, numAdultos3059Mujeres.Value);
 
                     InsertarDatosRangoEdad(connection, "Fomento_AdultosJo_18_29",
                         numJovenes1829Actividades.Value, numJovenes1829Hombres.Value, numJovenes1829Mujeres.Value);
@@ -91,7 +90,7 @@ namespace BibliotecaApp.Forms.Acciones
             }
 
             // Inicializar tabla de totales
-            string initTotales = "INSERT INTO Fomento_Totales (Total_Hombres, Total_Mujeres) VALUES (0, 0)";
+            string initTotales = "INSERT INTO Fomento_Totales (Totales_Hombres, Totales_Mujeres) VALUES (0, 0)";
             using (MySqlCommand cmd = new MySqlCommand(initTotales, connection))
             {
                 cmd.ExecuteNonQuery();
