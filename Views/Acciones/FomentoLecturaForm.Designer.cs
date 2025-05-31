@@ -61,6 +61,7 @@
             label14 = new Label();
             lblTotalActividades = new Label();
             lblTotalGeneral = new Label();
+            label4 = new Label();
             ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
             ((System.ComponentModel.ISupportInitialize)numNinos012Mujeres).BeginInit();
             ((System.ComponentModel.ISupportInitialize)numNinos012Hombres).BeginInit();
@@ -96,7 +97,7 @@
             // pictureBox1
             // 
             pictureBox1.Image = Properties.Resources.ayuntamientologo;
-            pictureBox1.Location = new Point(654, 92);
+            pictureBox1.Location = new Point(654, 14);
             pictureBox1.Name = "pictureBox1";
             pictureBox1.Size = new Size(250, 142);
             pictureBox1.SizeMode = PictureBoxSizeMode.Zoom;
@@ -377,17 +378,30 @@
             // 
             lblTotalGeneral.AutoSize = true;
             lblTotalGeneral.Font = new Font("Century Gothic", 12F, FontStyle.Italic, GraphicsUnit.Point, 0);
-            lblTotalGeneral.Location = new Point(748, 236);
+            lblTotalGeneral.Location = new Point(736, 186);
             lblTotalGeneral.Name = "lblTotalGeneral";
             lblTotalGeneral.Size = new Size(73, 19);
             lblTotalGeneral.TabIndex = 118;
             lblTotalGeneral.Text = "TOTAL M";
+            // 
+            // label4
+            // 
+            label4.AutoSize = true;
+            label4.Font = new Font("Century Gothic", 14.25F, FontStyle.Italic | FontStyle.Underline, GraphicsUnit.Point, 0);
+            label4.ForeColor = Color.DarkRed;
+            label4.Location = new Point(683, 159);
+            label4.Name = "label4";
+            label4.Size = new Size(187, 22);
+            label4.TabIndex = 119;
+            label4.Text = "TOTAL DE ASISTENTES";
+            label4.TextAlign = ContentAlignment.MiddleCenter;
             // 
             // FomentoLecturaForm
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(906, 318);
+            Controls.Add(label4);
             Controls.Add(lblTotalGeneral);
             Controls.Add(lblTotalActividades);
             Controls.Add(label14);
@@ -480,5 +494,6 @@
         private Label label14;
         private Label lblTotalActividades;
         private Label lblTotalGeneral;
+        private Label label4;
     }
 }
