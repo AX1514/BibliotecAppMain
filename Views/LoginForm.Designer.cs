@@ -72,22 +72,22 @@
             // label2
             // 
             label2.AutoSize = true;
-            label2.Font = new Font("Montserrat Medium", 9.749999F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label2.Font = new Font("Microsoft Sans Serif", 9.749999F, FontStyle.Bold, GraphicsUnit.Point, 0);
             label2.ForeColor = Color.DarkRed;
             label2.Location = new Point(116, 188);
             label2.Name = "label2";
-            label2.Size = new Size(66, 18);
+            label2.Size = new Size(61, 16);
             label2.TabIndex = 2;
             label2.Text = "Usuario";
             // 
             // label3
             // 
             label3.AutoSize = true;
-            label3.Font = new Font("Montserrat Medium", 9.749999F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label3.Font = new Font("Microsoft Sans Serif", 9.749999F, FontStyle.Bold, GraphicsUnit.Point, 0);
             label3.ForeColor = Color.DarkRed;
             label3.Location = new Point(106, 253);
             label3.Name = "label3";
-            label3.Size = new Size(94, 18);
+            label3.Size = new Size(86, 16);
             label3.TabIndex = 3;
             label3.Text = "Contraseña";
             // 
@@ -171,11 +171,11 @@
             // usuarioTxt
             // 
             usuarioTxt.BorderStyle = BorderStyle.FixedSingle;
-            usuarioTxt.Font = new Font("Montserrat Medium", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            usuarioTxt.Font = new Font("Microsoft Sans Serif", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
             usuarioTxt.Location = new Point(67, 216);
             usuarioTxt.Name = "usuarioTxt";
             usuarioTxt.PlaceholderText = "Ingresar usuario";
-            usuarioTxt.Size = new Size(202, 27);
+            usuarioTxt.Size = new Size(202, 26);
             usuarioTxt.TabIndex = 13;
             usuarioTxt.TextAlign = HorizontalAlignment.Center;
             usuarioTxt.Enter += usuarioTxt_Enter;
@@ -183,11 +183,11 @@
             // contraTxt
             // 
             contraTxt.BorderStyle = BorderStyle.FixedSingle;
-            contraTxt.Font = new Font("Montserrat Medium", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            contraTxt.Font = new Font("Microsoft Sans Serif", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
             contraTxt.Location = new Point(67, 286);
             contraTxt.Name = "contraTxt";
             contraTxt.PlaceholderText = "Ingresar contraseña";
-            contraTxt.Size = new Size(200, 27);
+            contraTxt.Size = new Size(200, 26);
             contraTxt.TabIndex = 14;
             contraTxt.Tag = "";
             contraTxt.TextAlign = HorizontalAlignment.Center;

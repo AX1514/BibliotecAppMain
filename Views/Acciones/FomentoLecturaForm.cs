@@ -83,17 +83,18 @@ namespace BibliotecaApp.Forms.Acciones
             {
                 // using (MySqlConnection connection = new MySqlConnection(connectionString))
                 {
-                    string query = "SELECT Totales_Hombres, Totales_Mujeres FROM Fomento_Totales";
+                    string query = "SELECT Total_Actividades, Total_Hombres, Total_Mujeres FROM Fomento_Totales";
                     using (MySqlCommand cmd = new MySqlCommand(query, connection))
                     {
                         using (MySqlDataReader reader = cmd.ExecuteReader())
                         {
                             if (reader.Read())
                             {
-                                lblTotalHombres.Text = reader["Totales_Hombres"].ToString();
-                                lblTotalMujeres.Text = reader["Totales_Mujeres"].ToString();
-                                lblTotalGeneral.Text = (Convert.ToInt32(reader["Totales_Hombres"]) +
-                                                    Convert.ToInt32(reader["Totales_Mujeres"])).ToString();
+                                lblTotalActividades.Text = reader["Total_Actividades"].ToString();
+                                lblTotalHombres.Text = reader["Total_Hombres"].ToString();
+                                lblTotalMujeres.Text = reader["Total_Mujeres"].ToString();
+                                lblTotalGeneral.Text = (Convert.ToInt32(reader["Total_Hombres"]) +
+                                                    Convert.ToInt32(reader["Total_Mujeres"])).ToString();
                             }
                         }
                     }
@@ -126,7 +127,7 @@ namespace BibliotecaApp.Forms.Acciones
                 }
             }
 
-            string initTotales = "INSERT INTO Fomento_Totales (Totales_Hombres, Totales_Mujeres) VALUES (0, 0)";
+            string initTotales = "INSERT INTO Fomento_Totales (Total_Hombres, Total_Mujeres) VALUES (0, 0)";
             using (MySqlCommand cmd = new MySqlCommand(initTotales, connection))
             {
                 cmd.ExecuteNonQuery();
