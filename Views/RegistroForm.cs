@@ -29,6 +29,19 @@ namespace BibliotecaApp.Forms
             string usuario = usuarioRegTxt.Text;
             string contrasena = contraRegTxt.Text;
 
+            // Validaciones más estrictas
+            if (string.IsNullOrWhiteSpace(usuario) || usuario.Length < 4)
+            {
+                MessageBox.Show("El usuario debe tener al menos 4 caracteres.");
+                return;
+            }
+
+            if (string.IsNullOrWhiteSpace(contrasena) || contrasena.Length < 6)
+            {
+                MessageBox.Show("La contraseña debe tener al menos 6 caracteres.");
+                return;
+            }
+
             _authController.RegistrarUsuario(usuario, contrasena, this);
         }
 

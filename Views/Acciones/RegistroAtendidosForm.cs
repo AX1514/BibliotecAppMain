@@ -12,16 +12,17 @@ namespace BibliotecaApp.Forms
 {
     public partial class RegistroAtendidosForm : Form
     {
-        public RegistroAtendidosForm()
+        private string _nombreUsuario;
+        public RegistroAtendidosForm(string nombreUsuario)
         {
             InitializeComponent();
+            _nombreUsuario = nombreUsuario;
         }
 
         private void volverBtn_Click(object sender, EventArgs e)
         {
-            ElegirAccionForm elegirAccionForm = new ElegirAccionForm("NombreUsuario");
-            this.Hide();
-            elegirAccionForm.Show();
+            this.Close();
+            new ElegirAccionForm(_nombreUsuario).Show();
         }
     }
 }

@@ -11,7 +11,7 @@ namespace BibliotecaApp.AccessData
 {
     internal class UsuarioDAO
     {
-        private string connectionString = "server=127.0.0.1;Database=biblioteca;User Id=root;password=12345";
+        private string connectionString = DatabaseConfig.ConnectionString;
 
         public bool ValidarUsuario(string usuario, string contraseña, Form currentForm)
         {

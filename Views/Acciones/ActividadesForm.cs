@@ -7,21 +7,23 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
+using static System.Windows.Forms.VisualStyles.VisualStyleElement.StartPanel;
 
 namespace BibliotecaApp.Forms.Acciones
 {
     public partial class ActividadesForm : Form
     {
-        public ActividadesForm()
+        private string _nombreUsuario;
+        public ActividadesForm(string nombreUusario)
         {
             InitializeComponent();
+            _nombreUsuario = nombreUusario;
         }
 
         private void volverBtn_Click(object sender, EventArgs e)
         {
-            ElegirAccionForm elegirForm = new ElegirAccionForm("NombreUsuario");
-            this.Hide();
-            elegirForm.Show();
+            this.Close();
+            new ElegirAccionForm(_nombreUsuario).Show();
         }
     }
 }

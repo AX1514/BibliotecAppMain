@@ -9,16 +9,18 @@ using System.Threading.Tasks;
 using System.Windows.Forms;
 using BibliotecaApp.Forms.Acciones;
 using BibliotecaApp.Models;
+using static System.Windows.Forms.VisualStyles.VisualStyleElement.StartPanel;
 
 namespace BibliotecaApp.Forms
 {
     public partial class ElegirAccionForm : Form
     {
-
+        private string _nombreUsuario;
         public ElegirAccionForm(string nombreUsuario) // Constructor modificado
         {
             InitializeComponent();
-            usuarioLbl.Text = $"Bienvenido, {nombreUsuario}"; // Muestra el nombre en el label
+            _nombreUsuario = nombreUsuario;
+            usuarioLbl.Text = $"Usuario: {_nombreUsuario}";
         }
 
         /*
@@ -32,62 +34,62 @@ namespace BibliotecaApp.Forms
         {
             MessageBox.Show("¡Hasta pronto!"); // Mensaje sin el label
             LoginForm loginForm = new LoginForm();
-            this.Hide();
+            this.Close();
             loginForm.Show();
         }
 
         private void reporteMensualBtn_Click(object sender, EventArgs e)
         {
-            ReporteMensualForm reporteMensualForm = new ReporteMensualForm();
+            ReporteMensualForm reporteMensualForm = new ReporteMensualForm(_nombreUsuario);
             this.Hide();
             reporteMensualForm.Show();
         }
 
         private void RegistroVisitasBtn_Click(object sender, EventArgs e)
         {
-            RegistroAtendidosForm registroAtendidosForm = new RegistroAtendidosForm();
+            RegistroAtendidosForm registroAtendidosForm = new RegistroAtendidosForm(_nombreUsuario);
             this.Hide();
             registroAtendidosForm.Show();
         }
 
         private void registroMaterialesBtn_Click(object sender, EventArgs e)
         {
-            RegistroMaterialesForm registroMaterialesForm = new RegistroMaterialesForm();
+            RegistroMaterialesForm registroMaterialesForm = new RegistroMaterialesForm(_nombreUsuario);
             this.Hide();
             registroMaterialesForm.Show();
         }
 
         private void prestamosBtn_Click(object sender, EventArgs e)
         {
-            PrestamosDomicilioForm prestamosDomicilioForm = new PrestamosDomicilioForm();
+            PrestamosDomicilioForm prestamosForm = new PrestamosDomicilioForm(_nombreUsuario);
             this.Hide();
-            prestamosDomicilioForm.Show();
+            prestamosForm.Show();
         }
 
         private void lecturaBtn_Click(object sender, EventArgs e)
         {
-            FomentoLecturaForm fomentoLecturaForm = new FomentoLecturaForm();
+            FomentoLecturaForm fomentoLecturaForm = new FomentoLecturaForm(_nombreUsuario);
             this.Hide();
             fomentoLecturaForm.Show();
         }
 
         private void visitasBtn_Click(object sender, EventArgs e)
         {
-            VisitasForm visitasForm = new VisitasForm();
+            VisitasForm visitasForm = new VisitasForm(_nombreUsuario);
             this.Hide();
             visitasForm.Show();
         }
 
         private void serviciosDigitalesBtn_Click(object sender, EventArgs e)
         {
-            moduloServiciosDigitalesForm moduloServiciosDigitalesForm = new moduloServiciosDigitalesForm();
+            moduloServiciosDigitalesForm moduloServiciosDigitalesForm = new moduloServiciosDigitalesForm(_nombreUsuario);
             this.Hide();
             moduloServiciosDigitalesForm.Show();
         }
 
         private void actividadesBtn_Click(object sender, EventArgs e)
         {
-            ActividadesForm actividadesForm = new ActividadesForm();
+            ActividadesForm actividadesForm = new ActividadesForm(_nombreUsuario);
             this.Hide();
             actividadesForm.Show();
         }

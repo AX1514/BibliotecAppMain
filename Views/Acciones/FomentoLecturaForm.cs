@@ -7,12 +7,14 @@ namespace BibliotecaApp.Forms.Acciones
 {
     public partial class FomentoLecturaForm : Form
     {
+        private string _nombreUsuario;
         private string connectionString = "Server=localhost;Database=biblioteca;Uid=root;Pwd=12345;";
 
-        public FomentoLecturaForm()
+        public FomentoLecturaForm(string nombreUsuario)
         {
             InitializeComponent();
             CargarDatosIniciales();
+            _nombreUsuario = nombreUsuario;
         }
 
         private void CargarDatosIniciales()
@@ -35,9 +37,8 @@ namespace BibliotecaApp.Forms.Acciones
 
         private void volverBtn_Click(object sender, EventArgs e)
         {
-            ElegirAccionForm elegirAccionForm = new ElegirAccionForm("NombreUsuario");
-            this.Hide();
-            elegirAccionForm.Show();
+            this.Close();
+            new ElegirAccionForm(_nombreUsuario).Show();
         }
 
         private void registrarLecturaBtn_Click(object sender, EventArgs e)
