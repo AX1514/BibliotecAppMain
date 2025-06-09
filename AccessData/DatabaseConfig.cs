@@ -8,6 +8,6 @@ namespace BibliotecaApp.AccessData
 {
     class DatabaseConfig
     {
-        public static string ConnectionString => "Server=localhost;Database=biblioteca;Uid=root;Pwd=12345;";
+        public static string ConnectionString => "Server=127.0.0.1;Database=bibliotecaMain;Uid=root;Pwd=;";
     }
 }

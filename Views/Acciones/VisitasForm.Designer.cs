@@ -29,42 +29,43 @@
         private void InitializeComponent()
         {
             volverBtn = new Button();
-            registrarLecturaBtn = new Button();
+            registrarVisitaBtn = new Button();
             label2 = new Label();
             label1 = new Label();
-            mujeresNum = new NumericUpDown();
-            hombresNum = new NumericUpDown();
+            numAdultos60Mujeres = new NumericUpDown();
+            numAdultos60Hombres = new NumericUpDown();
             label5 = new Label();
             label3 = new Label();
-            totalVisitasLbl = new Label();
+            lblTotalGeneral = new Label();
             label4 = new Label();
-            numericUpDown1 = new NumericUpDown();
-            numericUpDown2 = new NumericUpDown();
-            numericUpDown3 = new NumericUpDown();
-            numericUpDown4 = new NumericUpDown();
-            numericUpDown5 = new NumericUpDown();
-            numericUpDown6 = new NumericUpDown();
-            numericUpDown7 = new NumericUpDown();
-            numericUpDown8 = new NumericUpDown();
+            numAdultos3059Mujeres = new NumericUpDown();
+            numAdultos3059Hombres = new NumericUpDown();
+            numJovenes1829Mujeres = new NumericUpDown();
+            numJovenes1829Hombres = new NumericUpDown();
+            numAdolescentes1317Mujeres = new NumericUpDown();
+            numAdolescentes1317Hombres = new NumericUpDown();
+            numNinos012Mujeres = new NumericUpDown();
+            numNinos012Hombres = new NumericUpDown();
             label6 = new Label();
             label7 = new Label();
             label8 = new Label();
             label9 = new Label();
             label10 = new Label();
             label11 = new Label();
-            label12 = new Label();
-            label13 = new Label();
+            lblTotalMujeres = new Label();
+            lblTotalHombres = new Label();
             pictureBox1 = new PictureBox();
-            ((System.ComponentModel.ISupportInitialize)mujeresNum).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)hombresNum).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)numericUpDown1).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)numericUpDown2).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)numericUpDown3).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)numericUpDown4).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)numericUpDown5).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)numericUpDown6).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)numericUpDown7).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)numericUpDown8).BeginInit();
+            listBoxResumen = new ListBox();
+            ((System.ComponentModel.ISupportInitialize)numAdultos60Mujeres).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)numAdultos60Hombres).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)numAdultos3059Mujeres).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)numAdultos3059Hombres).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)numJovenes1829Mujeres).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)numJovenes1829Hombres).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)numAdolescentes1317Mujeres).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)numAdolescentes1317Hombres).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)numNinos012Mujeres).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)numNinos012Hombres).BeginInit();
             ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
             SuspendLayout();
             // 
@@ -82,18 +83,19 @@
             volverBtn.UseVisualStyleBackColor = false;
             volverBtn.Click += volverBtn_Click;
             // 
-            // registrarLecturaBtn
+            // registrarVisitaBtn
             // 
-            registrarLecturaBtn.BackColor = Color.DarkRed;
-            registrarLecturaBtn.FlatStyle = FlatStyle.Flat;
-            registrarLecturaBtn.Font = new Font("Arial Rounded MT Bold", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            registrarLecturaBtn.ForeColor = Color.White;
-            registrarLecturaBtn.Location = new Point(359, 259);
-            registrarLecturaBtn.Name = "registrarLecturaBtn";
-            registrarLecturaBtn.Size = new Size(143, 42);
-            registrarLecturaBtn.TabIndex = 63;
-            registrarLecturaBtn.Text = "Registrar datos";
-            registrarLecturaBtn.UseVisualStyleBackColor = false;
+            registrarVisitaBtn.BackColor = Color.DarkRed;
+            registrarVisitaBtn.FlatStyle = FlatStyle.Flat;
+            registrarVisitaBtn.Font = new Font("Arial Rounded MT Bold", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            registrarVisitaBtn.ForeColor = Color.White;
+            registrarVisitaBtn.Location = new Point(359, 259);
+            registrarVisitaBtn.Name = "registrarVisitaBtn";
+            registrarVisitaBtn.Size = new Size(143, 42);
+            registrarVisitaBtn.TabIndex = 63;
+            registrarVisitaBtn.Text = "Registrar datos";
+            registrarVisitaBtn.UseVisualStyleBackColor = false;
+            registrarVisitaBtn.Click += registrarVisitaBtn_Click;
             // 
             // label2
             // 
@@ -117,19 +119,19 @@
             label1.TabIndex = 61;
             label1.Text = "Hombres";
             // 
-            // mujeresNum
+            // numAdultos60Mujeres
             // 
-            mujeresNum.Location = new Point(431, 85);
-            mujeresNum.Name = "mujeresNum";
-            mujeresNum.Size = new Size(115, 23);
-            mujeresNum.TabIndex = 60;
+            numAdultos60Mujeres.Location = new Point(431, 85);
+            numAdultos60Mujeres.Name = "numAdultos60Mujeres";
+            numAdultos60Mujeres.Size = new Size(115, 23);
+            numAdultos60Mujeres.TabIndex = 60;
             // 
-            // hombresNum
+            // numAdultos60Hombres
             // 
-            hombresNum.Location = new Point(310, 85);
-            hombresNum.Name = "hombresNum";
-            hombresNum.Size = new Size(115, 23);
-            hombresNum.TabIndex = 59;
+            numAdultos60Hombres.Location = new Point(310, 85);
+            numAdultos60Hombres.Name = "numAdultos60Hombres";
+            numAdultos60Hombres.Size = new Size(115, 23);
+            numAdultos60Hombres.TabIndex = 59;
             // 
             // label5
             // 
@@ -153,15 +155,15 @@
             label3.TabIndex = 55;
             label3.Text = "Asistentes";
             // 
-            // totalVisitasLbl
+            // lblTotalGeneral
             // 
-            totalVisitasLbl.AutoSize = true;
-            totalVisitasLbl.Font = new Font("Century Gothic", 12F, FontStyle.Italic, GraphicsUnit.Point, 0);
-            totalVisitasLbl.Location = new Point(685, 170);
-            totalVisitasLbl.Name = "totalVisitasLbl";
-            totalVisitasLbl.Size = new Size(54, 19);
-            totalVisitasLbl.TabIndex = 64;
-            totalVisitasLbl.Text = "TOTAL";
+            lblTotalGeneral.AutoSize = true;
+            lblTotalGeneral.Font = new Font("Century Gothic", 12F, FontStyle.Italic, GraphicsUnit.Point, 0);
+            lblTotalGeneral.Location = new Point(685, 170);
+            lblTotalGeneral.Name = "lblTotalGeneral";
+            lblTotalGeneral.Size = new Size(54, 19);
+            lblTotalGeneral.TabIndex = 64;
+            lblTotalGeneral.Text = "TOTAL";
             // 
             // label4
             // 
@@ -175,61 +177,61 @@
             label4.Text = "TOTAL DE VISITAS PARA\r\nTODOS LOS RANGOS DE EDAD:";
             label4.TextAlign = ContentAlignment.MiddleCenter;
             // 
-            // numericUpDown1
+            // numAdultos3059Mujeres
             // 
-            numericUpDown1.Location = new Point(431, 114);
-            numericUpDown1.Name = "numericUpDown1";
-            numericUpDown1.Size = new Size(115, 23);
-            numericUpDown1.TabIndex = 67;
+            numAdultos3059Mujeres.Location = new Point(431, 114);
+            numAdultos3059Mujeres.Name = "numAdultos3059Mujeres";
+            numAdultos3059Mujeres.Size = new Size(115, 23);
+            numAdultos3059Mujeres.TabIndex = 67;
             // 
-            // numericUpDown2
+            // numAdultos3059Hombres
             // 
-            numericUpDown2.Location = new Point(310, 114);
-            numericUpDown2.Name = "numericUpDown2";
-            numericUpDown2.Size = new Size(115, 23);
-            numericUpDown2.TabIndex = 66;
+            numAdultos3059Hombres.Location = new Point(310, 114);
+            numAdultos3059Hombres.Name = "numAdultos3059Hombres";
+            numAdultos3059Hombres.Size = new Size(115, 23);
+            numAdultos3059Hombres.TabIndex = 66;
             // 
-            // numericUpDown3
+            // numJovenes1829Mujeres
             // 
-            numericUpDown3.Location = new Point(431, 143);
-            numericUpDown3.Name = "numericUpDown3";
-            numericUpDown3.Size = new Size(115, 23);
-            numericUpDown3.TabIndex = 69;
+            numJovenes1829Mujeres.Location = new Point(431, 143);
+            numJovenes1829Mujeres.Name = "numJovenes1829Mujeres";
+            numJovenes1829Mujeres.Size = new Size(115, 23);
+            numJovenes1829Mujeres.TabIndex = 69;
             // 
-            // numericUpDown4
+            // numJovenes1829Hombres
             // 
-            numericUpDown4.Location = new Point(310, 143);
-            numericUpDown4.Name = "numericUpDown4";
-            numericUpDown4.Size = new Size(115, 23);
-            numericUpDown4.TabIndex = 68;
+            numJovenes1829Hombres.Location = new Point(310, 143);
+            numJovenes1829Hombres.Name = "numJovenes1829Hombres";
+            numJovenes1829Hombres.Size = new Size(115, 23);
+            numJovenes1829Hombres.TabIndex = 68;
             // 
-            // numericUpDown5
+            // numAdolescentes1317Mujeres
             // 
-            numericUpDown5.Location = new Point(431, 172);
-            numericUpDown5.Name = "numericUpDown5";
-            numericUpDown5.Size = new Size(115, 23);
-            numericUpDown5.TabIndex = 71;
+            numAdolescentes1317Mujeres.Location = new Point(431, 172);
+            numAdolescentes1317Mujeres.Name = "numAdolescentes1317Mujeres";
+            numAdolescentes1317Mujeres.Size = new Size(115, 23);
+            numAdolescentes1317Mujeres.TabIndex = 71;
             // 
-            // numericUpDown6
+            // numAdolescentes1317Hombres
             // 
-            numericUpDown6.Location = new Point(310, 172);
-            numericUpDown6.Name = "numericUpDown6";
-            numericUpDown6.Size = new Size(115, 23);
-            numericUpDown6.TabIndex = 70;
+            numAdolescentes1317Hombres.Location = new Point(310, 172);
+            numAdolescentes1317Hombres.Name = "numAdolescentes1317Hombres";
+            numAdolescentes1317Hombres.Size = new Size(115, 23);
+            numAdolescentes1317Hombres.TabIndex = 70;
             // 
-            // numericUpDown7
+            // numNinos012Mujeres
             // 
-            numericUpDown7.Location = new Point(431, 201);
-            numericUpDown7.Name = "numericUpDown7";
-            numericUpDown7.Size = new Size(115, 23);
-            numericUpDown7.TabIndex = 73;
+            numNinos012Mujeres.Location = new Point(431, 201);
+            numNinos012Mujeres.Name = "numNinos012Mujeres";
+            numNinos012Mujeres.Size = new Size(115, 23);
+            numNinos012Mujeres.TabIndex = 73;
             // 
-            // numericUpDown8
+            // numNinos012Hombres
             // 
-            numericUpDown8.Location = new Point(310, 201);
-            numericUpDown8.Name = "numericUpDown8";
-            numericUpDown8.Size = new Size(115, 23);
-            numericUpDown8.TabIndex = 72;
+            numNinos012Hombres.Location = new Point(310, 201);
+            numNinos012Hombres.Name = "numNinos012Hombres";
+            numNinos012Hombres.Size = new Size(115, 23);
+            numNinos012Hombres.TabIndex = 72;
             // 
             // label6
             // 
@@ -297,25 +299,25 @@
             label11.TabIndex = 81;
             label11.Text = "TOTALES";
             // 
-            // label12
+            // lblTotalMujeres
             // 
-            label12.AutoSize = true;
-            label12.Font = new Font("Century Gothic", 12F, FontStyle.Italic, GraphicsUnit.Point, 0);
-            label12.Location = new Point(452, 233);
-            label12.Name = "label12";
-            label12.Size = new Size(69, 19);
-            label12.TabIndex = 82;
-            label12.Text = "TOTALM";
+            lblTotalMujeres.AutoSize = true;
+            lblTotalMujeres.Font = new Font("Century Gothic", 12F, FontStyle.Italic, GraphicsUnit.Point, 0);
+            lblTotalMujeres.Location = new Point(452, 233);
+            lblTotalMujeres.Name = "lblTotalMujeres";
+            lblTotalMujeres.Size = new Size(69, 19);
+            lblTotalMujeres.TabIndex = 82;
+            lblTotalMujeres.Text = "TOTALM";
             // 
-            // label13
+            // lblTotalHombres
             // 
-            label13.AutoSize = true;
-            label13.Font = new Font("Century Gothic", 12F, FontStyle.Italic, GraphicsUnit.Point, 0);
-            label13.Location = new Point(338, 234);
-            label13.Name = "label13";
-            label13.Size = new Size(65, 19);
-            label13.TabIndex = 83;
-            label13.Text = "TOTALH";
+            lblTotalHombres.AutoSize = true;
+            lblTotalHombres.Font = new Font("Century Gothic", 12F, FontStyle.Italic, GraphicsUnit.Point, 0);
+            lblTotalHombres.Location = new Point(338, 234);
+            lblTotalHombres.Name = "lblTotalHombres";
+            lblTotalHombres.Size = new Size(65, 19);
+            lblTotalHombres.TabIndex = 83;
+            lblTotalHombres.Text = "TOTALH";
             // 
             // pictureBox1
             // 
@@ -327,35 +329,45 @@
             pictureBox1.TabIndex = 84;
             pictureBox1.TabStop = false;
             // 
+            // listBoxResumen
+            // 
+            listBoxResumen.Font = new Font("Bahnschrift SemiCondensed", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            listBoxResumen.FormattingEnabled = true;
+            listBoxResumen.Location = new Point(550, 201);
+            listBoxResumen.Name = "listBoxResumen";
+            listBoxResumen.Size = new Size(308, 84);
+            listBoxResumen.TabIndex = 121;
+            // 
             // VisitasForm
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(861, 322);
+            Controls.Add(listBoxResumen);
             Controls.Add(pictureBox1);
-            Controls.Add(label13);
-            Controls.Add(label12);
+            Controls.Add(lblTotalHombres);
+            Controls.Add(lblTotalMujeres);
             Controls.Add(label11);
             Controls.Add(label10);
             Controls.Add(label9);
             Controls.Add(label8);
             Controls.Add(label7);
             Controls.Add(label6);
-            Controls.Add(numericUpDown7);
-            Controls.Add(numericUpDown8);
-            Controls.Add(numericUpDown5);
-            Controls.Add(numericUpDown6);
-            Controls.Add(numericUpDown3);
-            Controls.Add(numericUpDown4);
-            Controls.Add(numericUpDown1);
-            Controls.Add(numericUpDown2);
+            Controls.Add(numNinos012Mujeres);
+            Controls.Add(numNinos012Hombres);
+            Controls.Add(numAdolescentes1317Mujeres);
+            Controls.Add(numAdolescentes1317Hombres);
+            Controls.Add(numJovenes1829Mujeres);
+            Controls.Add(numJovenes1829Hombres);
+            Controls.Add(numAdultos3059Mujeres);
+            Controls.Add(numAdultos3059Hombres);
             Controls.Add(label4);
-            Controls.Add(totalVisitasLbl);
-            Controls.Add(registrarLecturaBtn);
+            Controls.Add(lblTotalGeneral);
+            Controls.Add(registrarVisitaBtn);
             Controls.Add(label2);
             Controls.Add(label1);
-            Controls.Add(mujeresNum);
-            Controls.Add(hombresNum);
+            Controls.Add(numAdultos60Mujeres);
+            Controls.Add(numAdultos60Hombres);
             Controls.Add(label5);
             Controls.Add(label3);
             Controls.Add(volverBtn);
@@ -363,16 +375,16 @@
             Name = "VisitasForm";
             StartPosition = FormStartPosition.CenterScreen;
             Text = "VisitasForm";
-            ((System.ComponentModel.ISupportInitialize)mujeresNum).EndInit();
-            ((System.ComponentModel.ISupportInitialize)hombresNum).EndInit();
-            ((System.ComponentModel.ISupportInitialize)numericUpDown1).EndInit();
-            ((System.ComponentModel.ISupportInitialize)numericUpDown2).EndInit();
-            ((System.ComponentModel.ISupportInitialize)numericUpDown3).EndInit();
-            ((System.ComponentModel.ISupportInitialize)numericUpDown4).EndInit();
-            ((System.ComponentModel.ISupportInitialize)numericUpDown5).EndInit();
-            ((System.ComponentModel.ISupportInitialize)numericUpDown6).EndInit();
-            ((System.ComponentModel.ISupportInitialize)numericUpDown7).EndInit();
-            ((System.ComponentModel.ISupportInitialize)numericUpDown8).EndInit();
+            ((System.ComponentModel.ISupportInitialize)numAdultos60Mujeres).EndInit();
+            ((System.ComponentModel.ISupportInitialize)numAdultos60Hombres).EndInit();
+            ((System.ComponentModel.ISupportInitialize)numAdultos3059Mujeres).EndInit();
+            ((System.ComponentModel.ISupportInitialize)numAdultos3059Hombres).EndInit();
+            ((System.ComponentModel.ISupportInitialize)numJovenes1829Mujeres).EndInit();
+            ((System.ComponentModel.ISupportInitialize)numJovenes1829Hombres).EndInit();
+            ((System.ComponentModel.ISupportInitialize)numAdolescentes1317Mujeres).EndInit();
+            ((System.ComponentModel.ISupportInitialize)numAdolescentes1317Hombres).EndInit();
+            ((System.ComponentModel.ISupportInitialize)numNinos012Mujeres).EndInit();
+            ((System.ComponentModel.ISupportInitialize)numNinos012Hombres).EndInit();
             ((System.ComponentModel.ISupportInitialize)pictureBox1).EndInit();
             ResumeLayout(false);
             PerformLayout();
@@ -381,31 +393,32 @@
         #endregion
 
         private Button volverBtn;
-        private Button registrarLecturaBtn;
+        private Button registrarVisitaBtn;
         private Label label2;
         private Label label1;
-        private NumericUpDown mujeresNum;
-        private NumericUpDown hombresNum;
+        private NumericUpDown numAdultos60Mujeres;
+        private NumericUpDown numAdultos60Hombres;
         private Label label5;
         private Label label3;
-        private Label totalVisitasLbl;
+        private Label lblTotalGeneral;
         private Label label4;
-        private NumericUpDown numericUpDown1;
-        private NumericUpDown numericUpDown2;
-        private NumericUpDown numericUpDown3;
-        private NumericUpDown numericUpDown4;
-        private NumericUpDown numericUpDown5;
-        private NumericUpDown numericUpDown6;
-        private NumericUpDown numericUpDown7;
-        private NumericUpDown numericUpDown8;
+        private NumericUpDown numAdultos3059Mujeres;
+        private NumericUpDown numAdultos3059Hombres;
+        private NumericUpDown numJovenes1829Mujeres;
+        private NumericUpDown numJovenes1829Hombres;
+        private NumericUpDown numAdolescentes1317Mujeres;
+        private NumericUpDown numAdolescentes1317Hombres;
+        private NumericUpDown numNinos012Mujeres;
+        private NumericUpDown numNinos012Hombres;
         private Label label6;
         private Label label7;
         private Label label8;
         private Label label9;
         private Label label10;
         private Label label11;
-        private Label label12;
-        private Label label13;
+        private Label lblTotalMujeres;
+        private Label lblTotalHombres;
         private PictureBox pictureBox1;
+        private ListBox listBoxResumen;
     }
 }

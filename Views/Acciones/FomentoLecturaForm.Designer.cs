@@ -60,7 +60,7 @@
             numAdultos60Actividades = new NumericUpDown();
             label14 = new Label();
             lblTotalActividades = new Label();
-            lblTotalGeneral = new Label();
+            lblTotalAsistentes = new Label();
             label4 = new Label();
             listBoxResumen = new ListBox();
             ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
@@ -375,15 +375,15 @@
             lblTotalActividades.TabIndex = 117;
             lblTotalActividades.Text = "TOTAL A";
             // 
-            // lblTotalGeneral
+            // lblTotalAsistentes
             // 
-            lblTotalGeneral.AutoSize = true;
-            lblTotalGeneral.Font = new Font("Century Gothic", 12F, FontStyle.Italic, GraphicsUnit.Point, 0);
-            lblTotalGeneral.Location = new Point(763, 183);
-            lblTotalGeneral.Name = "lblTotalGeneral";
-            lblTotalGeneral.Size = new Size(78, 19);
-            lblTotalGeneral.TabIndex = 118;
-            lblTotalGeneral.Text = "TOTAL AS";
+            lblTotalAsistentes.AutoSize = true;
+            lblTotalAsistentes.Font = new Font("Century Gothic", 12F, FontStyle.Italic, GraphicsUnit.Point, 0);
+            lblTotalAsistentes.Location = new Point(763, 183);
+            lblTotalAsistentes.Name = "lblTotalAsistentes";
+            lblTotalAsistentes.Size = new Size(78, 19);
+            lblTotalAsistentes.TabIndex = 118;
+            lblTotalAsistentes.Text = "TOTAL AS";
             // 
             // label4
             // 
@@ -413,7 +413,7 @@
             ClientSize = new Size(972, 318);
             Controls.Add(listBoxResumen);
             Controls.Add(label4);
-            Controls.Add(lblTotalGeneral);
+            Controls.Add(lblTotalAsistentes);
             Controls.Add(lblTotalActividades);
             Controls.Add(label14);
             Controls.Add(numNinos012Actividades);
@@ -504,7 +504,7 @@
         private NumericUpDown numAdultos60Actividades;
         private Label label14;
         private Label lblTotalActividades;
-        private Label lblTotalGeneral;
+        private Label lblTotalAsistentes;
         private Label label4;
         private ListBox listBoxResumen;
     }
