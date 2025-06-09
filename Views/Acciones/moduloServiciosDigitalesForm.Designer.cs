@@ -67,6 +67,7 @@
             numericUpDown18 = new NumericUpDown();
             label14 = new Label();
             label16 = new Label();
+            listBoxResumen = new ListBox();
             ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
             ((System.ComponentModel.ISupportInitialize)numericUpDown7).BeginInit();
             ((System.ComponentModel.ISupportInitialize)numericUpDown8).BeginInit();
@@ -441,11 +442,21 @@
             label16.TabIndex = 124;
             label16.Text = "Asistentes a cursos";
             // 
+            // listBoxResumen
+            // 
+            listBoxResumen.Font = new Font("Bahnschrift SemiCondensed", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            listBoxResumen.FormattingEnabled = true;
+            listBoxResumen.Location = new Point(856, 217);
+            listBoxResumen.Name = "listBoxResumen";
+            listBoxResumen.Size = new Size(308, 84);
+            listBoxResumen.TabIndex = 125;
+            // 
             // moduloServiciosDigitalesForm
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(1153, 324);
+            ClientSize = new Size(1173, 324);
+            Controls.Add(listBoxResumen);
             Controls.Add(label16);
             Controls.Add(label14);
             Controls.Add(numericUpDown14);
@@ -555,5 +566,6 @@
         private NumericUpDown numericUpDown18;
         private Label label14;
         private Label label16;
+        private ListBox listBoxResumen;
     }
 }
