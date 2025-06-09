@@ -47,7 +47,7 @@ namespace BibliotecaApp.Forms
 
         private void RegistroVisitasBtn_Click(object sender, EventArgs e)
         {
-            RegistroAtendidosForm registroAtendidosForm = new RegistroAtendidosForm(_nombreUsuario);
+            RegistroVisitasForm registroAtendidosForm = new RegistroVisitasForm(_nombreUsuario);
             this.Hide();
             registroAtendidosForm.Show();
         }
@@ -75,7 +75,7 @@ namespace BibliotecaApp.Forms
 
         private void visitasBtn_Click(object sender, EventArgs e)
         {
-            VisitasForm visitasForm = new VisitasForm(_nombreUsuario);
+            VisitasGuiadasForm visitasForm = new VisitasGuiadasForm(_nombreUsuario);
             this.Hide();
             visitasForm.Show();
         }

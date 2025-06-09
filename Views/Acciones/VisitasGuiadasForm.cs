@@ -5,12 +5,12 @@ using MySql.Data.MySqlClient;
 
 namespace BibliotecaApp.Forms.Acciones
 {
-    public partial class VisitasForm : Form
+    public partial class VisitasGuiadasForm : Form
     {
         private string _nombreUsuario;
         private string connectionString = "Server=localhost;Database=bibliotecaMain;Uid=root;Pwd=;";
 
-        public VisitasForm(string nombreUsuario)
+        public VisitasGuiadasForm(string nombreUsuario)
         {
             InitializeComponent();
             _nombreUsuario = nombreUsuario;

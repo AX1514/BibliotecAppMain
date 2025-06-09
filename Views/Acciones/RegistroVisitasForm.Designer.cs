@@ -1,6 +1,6 @@
 ﻿namespace BibliotecaApp.Forms
 {
-    partial class RegistroAtendidosForm
+    partial class RegistroVisitasForm
     {
         /// <summary>
         /// Required designer variable.
@@ -29,23 +29,23 @@
         private void InitializeComponent()
         {
             volverBtn = new Button();
-            academicoComboBox = new ComboBox();
+            nivelAcademicoCmb = new ComboBox();
             label1 = new Label();
             label2 = new Label();
-            ocupacionComboBox = new ComboBox();
+            ocupacionCmb = new ComboBox();
             label3 = new Label();
-            comboBox1 = new ComboBox();
+            generoCmb = new ComboBox();
             label4 = new Label();
-            discapacidadListBox = new CheckedListBox();
             label5 = new Label();
-            button1 = new Button();
+            registrarBtn = new Button();
             pictureBox1 = new PictureBox();
-            textBox1 = new TextBox();
+            nombreTxt = new TextBox();
             label6 = new Label();
-            numericUpDown1 = new NumericUpDown();
+            edadNum = new NumericUpDown();
             label7 = new Label();
+            discapacidadSiChk = new CheckBox();
             ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)numericUpDown1).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)edadNum).BeginInit();
             SuspendLayout();
             // 
             // volverBtn
@@ -62,15 +62,15 @@
             volverBtn.UseVisualStyleBackColor = false;
             volverBtn.Click += volverBtn_Click;
             // 
-            // academicoComboBox
+            // nivelAcademicoCmb
             // 
-            academicoComboBox.Font = new Font("Microsoft Sans Serif", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            academicoComboBox.FormattingEnabled = true;
-            academicoComboBox.Items.AddRange(new object[] { "Preescolar", "Primaria", "Secundaria", "Bachillerato o preparatoria", "Licenciatura", "Posgrado" });
-            academicoComboBox.Location = new Point(591, 80);
-            academicoComboBox.Name = "academicoComboBox";
-            academicoComboBox.Size = new Size(241, 24);
-            academicoComboBox.TabIndex = 23;
+            nivelAcademicoCmb.Font = new Font("Microsoft Sans Serif", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            nivelAcademicoCmb.FormattingEnabled = true;
+            nivelAcademicoCmb.Items.AddRange(new object[] { "Preescolar", "Primaria", "Secundaria", "Bachillerato o preparatoria", "Licenciatura", "Posgrado" });
+            nivelAcademicoCmb.Location = new Point(591, 80);
+            nivelAcademicoCmb.Name = "nivelAcademicoCmb";
+            nivelAcademicoCmb.Size = new Size(241, 24);
+            nivelAcademicoCmb.TabIndex = 23;
             // 
             // label1
             // 
@@ -94,15 +94,15 @@
             label2.TabIndex = 25;
             label2.Text = "Ocupación";
             // 
-            // ocupacionComboBox
+            // ocupacionCmb
             // 
-            ocupacionComboBox.Font = new Font("Microsoft Sans Serif", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            ocupacionComboBox.FormattingEnabled = true;
-            ocupacionComboBox.Items.AddRange(new object[] { "Hogar", "Trabajador", "Estudiante", "Desocupado" });
-            ocupacionComboBox.Location = new Point(626, 139);
-            ocupacionComboBox.Name = "ocupacionComboBox";
-            ocupacionComboBox.Size = new Size(151, 24);
-            ocupacionComboBox.TabIndex = 26;
+            ocupacionCmb.Font = new Font("Microsoft Sans Serif", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            ocupacionCmb.FormattingEnabled = true;
+            ocupacionCmb.Items.AddRange(new object[] { "Hogar", "Trabajador", "Estudiante", "Desocupado" });
+            ocupacionCmb.Location = new Point(626, 139);
+            ocupacionCmb.Name = "ocupacionCmb";
+            ocupacionCmb.Size = new Size(151, 24);
+            ocupacionCmb.TabIndex = 26;
             // 
             // label3
             // 
@@ -115,15 +115,15 @@
             label3.TabIndex = 27;
             label3.Text = "Género";
             // 
-            // comboBox1
+            // generoCmb
             // 
-            comboBox1.Font = new Font("Microsoft Sans Serif", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            comboBox1.FormattingEnabled = true;
-            comboBox1.Items.AddRange(new object[] { "Hombre", "Mujer" });
-            comboBox1.Location = new Point(124, 139);
-            comboBox1.Name = "comboBox1";
-            comboBox1.Size = new Size(129, 24);
-            comboBox1.TabIndex = 28;
+            generoCmb.Font = new Font("Microsoft Sans Serif", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            generoCmb.FormattingEnabled = true;
+            generoCmb.Items.AddRange(new object[] { "Hombre", "Mujer" });
+            generoCmb.Location = new Point(124, 139);
+            generoCmb.Name = "generoCmb";
+            generoCmb.Size = new Size(129, 24);
+            generoCmb.TabIndex = 28;
             // 
             // label4
             // 
@@ -136,17 +136,6 @@
             label4.TabIndex = 29;
             label4.Text = "Discapacidad";
             // 
-            // discapacidadListBox
-            // 
-            discapacidadListBox.BorderStyle = BorderStyle.FixedSingle;
-            discapacidadListBox.Font = new Font("Microsoft Sans Serif", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            discapacidadListBox.FormattingEnabled = true;
-            discapacidadListBox.Items.AddRange(new object[] { "Sí", "No" });
-            discapacidadListBox.Location = new Point(389, 139);
-            discapacidadListBox.Name = "discapacidadListBox";
-            discapacidadListBox.Size = new Size(151, 36);
-            discapacidadListBox.TabIndex = 2;
-            // 
             // label5
             // 
             label5.AutoSize = true;
@@ -158,18 +147,19 @@
             label5.TabIndex = 30;
             label5.Text = "DATOS DEL VISITANTE";
             // 
-            // button1
+            // registrarBtn
             // 
-            button1.BackColor = Color.DarkRed;
-            button1.FlatStyle = FlatStyle.Flat;
-            button1.Font = new Font("Microsoft Sans Serif", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            button1.ForeColor = Color.White;
-            button1.Location = new Point(903, 154);
-            button1.Name = "button1";
-            button1.Size = new Size(141, 43);
-            button1.TabIndex = 32;
-            button1.Text = "Registrar datos del visitante";
-            button1.UseVisualStyleBackColor = false;
+            registrarBtn.BackColor = Color.DarkRed;
+            registrarBtn.FlatStyle = FlatStyle.Flat;
+            registrarBtn.Font = new Font("Microsoft Sans Serif", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            registrarBtn.ForeColor = Color.White;
+            registrarBtn.Location = new Point(903, 154);
+            registrarBtn.Name = "registrarBtn";
+            registrarBtn.Size = new Size(141, 43);
+            registrarBtn.TabIndex = 32;
+            registrarBtn.Text = "Registrar datos del visitante";
+            registrarBtn.UseVisualStyleBackColor = false;
+            registrarBtn.Click += registrarBtn_Click;
             // 
             // pictureBox1
             // 
@@ -181,12 +171,12 @@
             pictureBox1.TabIndex = 33;
             pictureBox1.TabStop = false;
             // 
-            // textBox1
+            // nombreTxt
             // 
-            textBox1.Location = new Point(42, 80);
-            textBox1.Name = "textBox1";
-            textBox1.Size = new Size(307, 23);
-            textBox1.TabIndex = 34;
+            nombreTxt.Location = new Point(42, 80);
+            nombreTxt.Name = "nombreTxt";
+            nombreTxt.Size = new Size(307, 23);
+            nombreTxt.TabIndex = 34;
             // 
             // label6
             // 
@@ -199,12 +189,12 @@
             label6.TabIndex = 35;
             label6.Text = "Nombre";
             // 
-            // numericUpDown1
+            // edadNum
             // 
-            numericUpDown1.Location = new Point(389, 82);
-            numericUpDown1.Name = "numericUpDown1";
-            numericUpDown1.Size = new Size(151, 23);
-            numericUpDown1.TabIndex = 36;
+            edadNum.Location = new Point(389, 82);
+            edadNum.Name = "edadNum";
+            edadNum.Size = new Size(151, 23);
+            edadNum.TabIndex = 36;
             // 
             // label7
             // 
@@ -217,33 +207,43 @@
             label7.TabIndex = 37;
             label7.Text = "Edad";
             // 
-            // RegistroAtendidosForm
+            // discapacidadSiChk
+            // 
+            discapacidadSiChk.AutoSize = true;
+            discapacidadSiChk.Location = new Point(455, 144);
+            discapacidadSiChk.Name = "discapacidadSiChk";
+            discapacidadSiChk.Size = new Size(35, 19);
+            discapacidadSiChk.TabIndex = 39;
+            discapacidadSiChk.Text = "Sí";
+            discapacidadSiChk.UseVisualStyleBackColor = true;
+            // 
+            // RegistroVisitasForm
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(1107, 230);
+            Controls.Add(discapacidadSiChk);
             Controls.Add(label7);
-            Controls.Add(numericUpDown1);
+            Controls.Add(edadNum);
             Controls.Add(label6);
-            Controls.Add(textBox1);
+            Controls.Add(nombreTxt);
             Controls.Add(pictureBox1);
-            Controls.Add(button1);
+            Controls.Add(registrarBtn);
             Controls.Add(label5);
-            Controls.Add(discapacidadListBox);
             Controls.Add(label4);
-            Controls.Add(comboBox1);
+            Controls.Add(generoCmb);
             Controls.Add(label3);
-            Controls.Add(ocupacionComboBox);
+            Controls.Add(ocupacionCmb);
             Controls.Add(label2);
             Controls.Add(label1);
-            Controls.Add(academicoComboBox);
+            Controls.Add(nivelAcademicoCmb);
             Controls.Add(volverBtn);
             FormBorderStyle = FormBorderStyle.None;
-            Name = "RegistroAtendidosForm";
+            Name = "RegistroVisitasForm";
             StartPosition = FormStartPosition.CenterScreen;
             Text = "RegistroAtendidosForm";
             ((System.ComponentModel.ISupportInitialize)pictureBox1).EndInit();
-            ((System.ComponentModel.ISupportInitialize)numericUpDown1).EndInit();
+            ((System.ComponentModel.ISupportInitialize)edadNum).EndInit();
             ResumeLayout(false);
             PerformLayout();
         }
@@ -251,20 +251,20 @@
         #endregion
 
         private Button volverBtn;
-        private ComboBox academicoComboBox;
+        private ComboBox nivelAcademicoCmb;
         private Label label1;
         private Label label2;
-        private ComboBox ocupacionComboBox;
+        private ComboBox ocupacionCmb;
         private Label label3;
-        private ComboBox comboBox1;
+        private ComboBox generoCmb;
         private Label label4;
-        private CheckedListBox discapacidadListBox;
         private Label label5;
-        private Button button1;
+        private Button registrarBtn;
         private PictureBox pictureBox1;
-        private TextBox textBox1;
+        private TextBox nombreTxt;
         private Label label6;
-        private NumericUpDown numericUpDown1;
+        private NumericUpDown edadNum;
         private Label label7;
+        private CheckBox discapacidadSiChk;
     }
 }

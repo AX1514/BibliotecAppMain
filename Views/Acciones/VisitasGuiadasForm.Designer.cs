@@ -1,6 +1,6 @@
 ﻿namespace BibliotecaApp.Forms.Acciones
 {
-    partial class VisitasForm
+    partial class VisitasGuiadasForm
     {
         /// <summary>
         /// Required designer variable.
