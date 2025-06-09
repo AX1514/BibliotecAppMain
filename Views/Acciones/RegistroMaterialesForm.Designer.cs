@@ -101,6 +101,7 @@
             registrarMaterialesBtn.TabIndex = 33;
             registrarMaterialesBtn.Text = "Registrar materiales utilizados";
             registrarMaterialesBtn.UseVisualStyleBackColor = false;
+            registrarMaterialesBtn.Click += registrarMaterialesBtn_Click;
             // 
             // coleccionGeneralNum
             // 

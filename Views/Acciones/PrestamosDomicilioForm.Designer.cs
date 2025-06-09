@@ -147,7 +147,6 @@
             registrarLibrosbtn.TabIndex = 53;
             registrarLibrosbtn.Text = "Registrar libros";
             registrarLibrosbtn.UseVisualStyleBackColor = false;
-            registrarLibrosbtn.Click += registrarLibrosbtn_Click;
             // 
             // PrestamosDomicilioForm
             // 

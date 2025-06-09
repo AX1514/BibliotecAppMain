@@ -66,13 +66,10 @@ namespace BibliotecaApp.Forms
             }
         }
 
-
         private void volverBtn_Click(object sender, EventArgs e)
         {
             this.Close();
             new ElegirAccionForm(_nombreUsuario).Show();
         }
-
-
     }
 }
