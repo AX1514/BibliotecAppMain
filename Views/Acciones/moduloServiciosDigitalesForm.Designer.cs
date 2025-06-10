@@ -291,6 +291,7 @@
             registrarLecturaBtn.TabIndex = 91;
             registrarLecturaBtn.Text = "Registrar datos";
             registrarLecturaBtn.UseVisualStyleBackColor = false;
+            registrarLecturaBtn.Click += registrarLecturaBtn_Click;
             // 
             // label2
             // 
