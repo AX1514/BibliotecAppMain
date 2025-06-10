@@ -6,6 +6,7 @@ namespace BibliotecaApp.Forms.Acciones
     public partial class moduloServiciosDigitalesForm : Form
     {
         private string _nombreUsuario;
+        private string connectionString = DatabaseConfig.ConnectionString;
         public moduloServiciosDigitalesForm(string nombreUsuario)
         {
             InitializeComponent();
