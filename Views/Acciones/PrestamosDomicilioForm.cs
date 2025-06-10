@@ -15,6 +15,7 @@ namespace BibliotecaApp.Forms.Acciones
     public partial class PrestamosDomicilioForm : Form
     {
         private string _nombreUsuario;
+        private string connectionString = DatabaseConfig.ConnectionString;
         public PrestamosDomicilioForm(string nombreUsuario)
         {
             InitializeComponent();
@@ -26,8 +27,6 @@ namespace BibliotecaApp.Forms.Acciones
             this.Close();
             new ElegirAccionForm(_nombreUsuario).Show();
         }
-
-
 
         private void registrarPrestamoBtn_Click(object sender, EventArgs e)
         {
@@ -61,6 +60,5 @@ namespace BibliotecaApp.Forms.Acciones
                 MessageBox.Show("Error al guardar los datos: " + ex.Message);
             }
         }
-
     }
 }

@@ -16,6 +16,7 @@ namespace BibliotecaApp.Forms.Acciones
     public partial class ActividadesForm : Form
     {
         private string _nombreUsuario;
+        private string connectionString = DatabaseConfig.ConnectionString;
         public ActividadesForm(string nombreUusario)
         {
             InitializeComponent();

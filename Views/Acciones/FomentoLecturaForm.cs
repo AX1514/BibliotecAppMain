@@ -8,7 +8,7 @@ namespace BibliotecaApp.Forms.Acciones
     public partial class FomentoLecturaForm : Form
     {
         private string _nombreUsuario;
-        private string connectionString = "Server=localhost;Database=bibliotecaMain;Uid=root;Pwd=;";
+        private string connectionString = "Server=localhost;Database=bibliotecaMain;Uid=root;Pwd=12345;";
 
         public FomentoLecturaForm(string nombreUsuario)
         {

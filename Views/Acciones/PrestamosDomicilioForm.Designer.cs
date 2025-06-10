@@ -75,6 +75,7 @@
             registrarPrestamoBtn.TabIndex = 44;
             registrarPrestamoBtn.Text = "Registrar préstamo";
             registrarPrestamoBtn.UseVisualStyleBackColor = false;
+            registrarPrestamoBtn.Click += registrarPrestamoBtn_Click;
             // 
             // volverBtn
             // 

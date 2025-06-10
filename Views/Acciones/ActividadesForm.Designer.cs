@@ -352,6 +352,7 @@
             registrarActividadesBtn.TabIndex = 112;
             registrarActividadesBtn.Text = "Registrar datos";
             registrarActividadesBtn.UseVisualStyleBackColor = false;
+            registrarActividadesBtn.Click += registrarActividadesBtn_Click;
             // 
             // label14
             // 
