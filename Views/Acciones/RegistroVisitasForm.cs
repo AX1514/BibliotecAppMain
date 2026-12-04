@@ -15,21 +15,36 @@ namespace BibliotecaApp.Forms
             _nombreUsuario = nombreUsuario;
         }
 
+        private string NormalizarGenero(string valorSeleccionado)
+        {
+            return valorSeleccionado?.Trim() switch
+            {
+                "Hombre" => "Masculino",
+                "Mujer" => "Femenino",
+                "Masculino" => "Masculino",
+                "Femenino" => "Femenino",
+                "Otro" => "Otro",
+                _ => "Otro"
+            };
+        }
+
         private void registrarBtn_Click(object sender, EventArgs e)
         {
             string nombre = nombreTxt.Text.Trim();
             int edad = (int)edadNum.Value;
-            string genero = generoCmb.SelectedItem?.ToString();
+            string generoSeleccionado = generoCmb.SelectedItem?.ToString();
             string nivelAcademico = nivelAcademicoCmb.SelectedItem?.ToString();
             string ocupacion = ocupacionCmb.SelectedItem?.ToString();
 
             bool discapacidad = discapacidadSiChk.Checked;
 
-            if (string.IsNullOrWhiteSpace(nombre) || genero == null || nivelAcademico == null || ocupacion == null)
+            if (string.IsNullOrWhiteSpace(nombre) || generoSeleccionado == null || nivelAcademico == null || ocupacion == null)
             {
                 MessageBox.Show("Por favor, completa todos los campos.", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
                 return;
             }
+
+            string genero = NormalizarGenero(generoSeleccionado);
 
             try
             {

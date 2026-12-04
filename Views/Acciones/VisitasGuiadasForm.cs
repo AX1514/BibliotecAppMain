@@ -179,7 +179,7 @@ namespace BibliotecaApp.Forms.Acciones
                               "SUM(a.cantidad) AS Total_General " +
                               "FROM asistencia a " +
                               "RIGHT JOIN rango_edad re ON a.rango_edad_id = re.id " +
-                              "GROUP BY re.descripcion " +
+                              "GROUP BY re.id, re.descripcion " +
                               "ORDER BY re.id";
 
                 using (MySqlCommand cmd = new MySqlCommand(query, connection))

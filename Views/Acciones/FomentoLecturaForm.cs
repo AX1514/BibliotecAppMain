@@ -8,7 +8,7 @@ namespace BibliotecaApp.Forms.Acciones
     public partial class FomentoLecturaForm : Form
     {
         private string _nombreUsuario;
-        private string connectionString = "Server=localhost;Database=bibliotecaMain;Uid=root;Pwd=12345;";
+        private string connectionString = "Server=localhost;Database=bibliotecaMain;Uid=root;Pwd=;";
 
         public FomentoLecturaForm(string nombreUsuario)
         {
@@ -123,7 +123,7 @@ namespace BibliotecaApp.Forms.Acciones
                                "SUM(l.mujeres) AS Mujeres, SUM(l.hombres + l.mujeres) AS Total " +
                                "FROM LecturaAsistentes l " +
                                "JOIN GrupoEdad g ON l.grupo_edad_id = g.id " +
-                               "GROUP BY g.descripcion ORDER BY g.id";
+                               "GROUP BY g.id, g.descripcion ORDER BY g.id";
 
                 using (MySqlCommand cmd = new MySqlCommand(query, connection))
                 {
