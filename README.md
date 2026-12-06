@@ -1,3 +1,5 @@
+![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 # BibliotecaApp — Sistema de Gestión y Reportes Operativos
 
 Aplicación de escritorio desarrollada en **C# y .NET (Windows Forms)** con conexión a **MySQL**, orientada al registro operativo diario, control de asistencia, gestión de materiales, actividades culturales y generación de reportes mensuales en bibliotecas públicas.
